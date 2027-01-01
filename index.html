@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sweet Family — Sharma Parivaar | Mohammadabad, Ghazipur</title>
-  <meta name="description" content="Sweet Family — Sharma Parivaar (6 Brothers, 26 Members, Mohammadabad, Ghazipur, UP, India). Editorial family portal, XP leaderboard, member profiles, and weekend fun zone." />
+  <meta name="description" content="Sweet Family — Sharma Parivaar (6 Brothers, 26 Members, Mohammadabad, Ghazipur, UP, India). Editorial family portal, Family Code Login, RPG profiles, Festivals & Events, and Family Memories." />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F59E0B'/%3E%3Cstop offset='100%25' stop-color='%23F97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-weight='bold' font-size='32'%3ES%3C/text%3E%3C/svg%3E" />
 
@@ -59,12 +59,18 @@
       overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
     }
     svg { max-width: 100%; flex-shrink: 0; }
+    img { display: block; max-width: 100%; }
+    .object-cover { object-fit: cover; }
+    .object-top { object-position: top center; }
+    .object-contain { object-fit: contain; }
+    .w-3 { width: 0.75rem; height: 0.75rem; }
     .w-3\.5 { width: 0.875rem; height: 0.875rem; }
     .w-4 { width: 1rem; height: 1rem; }
     .w-5 { width: 1.25rem; height: 1.25rem; }
     .w-6 { width: 1.5rem; height: 1.5rem; }
     .w-7 { width: 1.75rem; height: 1.75rem; }
     .w-8 { width: 2rem; height: 2rem; }
+    .w-9 { width: 2.25rem; height: 2.25rem; }
     .w-10 { width: 2.5rem; height: 2.5rem; }
     .w-11 { width: 2.75rem; height: 2.75rem; }
     .w-12 { width: 3rem; height: 3rem; }
@@ -75,12 +81,14 @@
     .h-3 { height: 0.75rem; }
     .h-7 { height: 1.75rem; }
     .h-8 { height: 2rem; }
+    .h-9 { height: 2.25rem; }
     .h-10 { height: 2.5rem; }
     .h-11 { height: 2.75rem; }
     .h-12 { height: 3rem; }
     .h-14 { height: 3.5rem; }
     .h-16 { height: 4rem; }
     .h-20 { height: 5rem; }
+    .h-full { height: 100%; }
     .font-serif { font-family: 'Playfair Display', Georgia, serif; }
     .bg-warmwhite { background-color: #FAF9F6; }
     .bg-white { background-color: #FFFFFF; }
@@ -93,6 +101,7 @@
     .text-emerald-600 { color: #059669; }
     .text-emerald-700 { color: #047857; }
     .bg-amber-50 { background-color: #FFFBEB; }
+    .bg-amber-100 { background-color: #FEF3C7; }
     .bg-orange-50 { background-color: #FFF7ED; }
     .bg-emerald-50 { background-color: #ECFDF5; }
     .bg-emerald-500 { background-color: #10B981; }
@@ -112,6 +121,7 @@
     .max-w-7xl { max-width: 80rem; margin-left: auto; margin-right: auto; }
     .max-w-5xl { max-width: 64rem; margin-left: auto; margin-right: auto; }
     .max-w-4xl { max-width: 56rem; margin-left: auto; margin-right: auto; }
+    .max-w-md { max-width: 28rem; }
     .rounded-full { border-radius: 9999px; }
     .rounded-3xl { border-radius: 1.5rem; }
     .rounded-2xl { border-radius: 1rem; }
@@ -127,9 +137,12 @@
     .items-end { align-items: flex-end; }
     .justify-between { justify-content: space-between; }
     .justify-center { justify-content: center; }
+    .justify-end { justify-content: flex-end; }
     .flex-col { flex-direction: column; }
     .flex-wrap { flex-wrap: wrap; }
     .flex-1 { flex: 1 1 0%; }
+    .shrink-0 { flex-shrink: 0; }
+    .gap-1\.5 { gap: 0.375rem; }
     .gap-2 { gap: 0.5rem; }
     .gap-2\.5 { gap: 0.625rem; }
     .gap-3 { gap: 0.75rem; }
@@ -138,10 +151,13 @@
     .gap-6 { gap: 1.5rem; }
     .gap-8 { gap: 2rem; }
     .gap-10 { gap: 2.5rem; }
+    .p-3 { padding: 0.75rem; }
     .p-4 { padding: 1rem; }
     .p-5 { padding: 1.25rem; }
     .p-6 { padding: 1.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
     .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
     .px-4 { padding-left: 1rem; padding-right: 1rem; }
     .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
     .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
@@ -158,9 +174,18 @@
     .absolute { position: absolute; }
     .sticky { position: sticky; top: 0; }
     .fixed { position: fixed; }
+    .inset-0 { inset: 0; }
+    .bottom-4 { bottom: 1rem; }
+    .right-4 { right: 1rem; }
+    .top-20 { top: 5rem; }
+    .z-10 { z-index: 10; }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
     .overflow-hidden { overflow: hidden; }
     .overflow-x-auto { overflow-x: auto; }
+    .overflow-y-auto { overflow-y: auto; }
     .w-full { width: 100%; }
+    .text-left { text-align: left; }
     .text-center { text-align: center; }
     .text-right { text-align: right; }
     .font-bold { font-weight: 700; }
@@ -168,14 +193,17 @@
     .font-semibold { font-weight: 600; }
     .text-xs { font-size: 0.75rem; line-height: 1rem; }
     .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
     .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
     .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
     .text-2xl { font-size: 1.5rem; line-height: 2rem; }
     .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
     .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
     .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @media (min-width: 640px) {
+      .sm\:inline { display: inline; }
       .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .sm\:p-8 { padding: 2rem; }
@@ -209,9 +237,10 @@
     }
     a { color: inherit; text-decoration: none; }
     button { cursor: pointer; border: 0; font-family: inherit; }
-    input, textarea { font-family: inherit; border: 0; }
+    input, textarea, select { font-family: inherit; border: 0; }
     .hero-arch { border-radius: 2.5rem 2.5rem 2.5rem 7rem; }
-    .soft-ring { box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.05); }
+    .soft-ring { box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.06); }
+    .amber-ring { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.16), 0 24px 48px -12px rgba(245, 158, 11, 0.22); }
     .reveal {
       opacity: 0;
       transform: translateY(18px);
@@ -228,42 +257,130 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     #confetti-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 9999; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: rgba(17, 24, 39, 0.38);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background-color: rgba(17, 24, 39, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .dock-shell {
+      position: fixed;
+      bottom: 1rem;
+      right: 1rem;
+      z-index: 40;
+      max-width: calc(100vw - 2rem);
+    }
+    .ambient-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      opacity: 0.06;
+      pointer-events: none;
+    }
+    .ambient-fade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(250, 249, 246, 0.92) 0%, rgba(250, 249, 246, 0.72) 50%, rgba(250, 249, 246, 0.96) 100%);
+      pointer-events: none;
+    }
+    .hero-collage-wrap {
+      position: relative;
+      padding-bottom: 2.25rem;
+    }
+    .hero-primary-frame {
+      position: relative;
+      border-radius: 2.5rem 2.5rem 2.5rem 6.5rem;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FFFBEB, #FFF7ED);
+      aspect-ratio: 4 / 3;
+    }
+    .hero-secondary-frame {
+      position: absolute;
+      bottom: 0;
+      left: -0.5rem;
+      width: 48%;
+      max-width: 220px;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      border: 4px solid #FFFFFF;
+      background: #FFFFFF;
+      aspect-ratio: 4 / 3;
+      z-index: 20;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @media (min-width: 640px) {
+      .hero-secondary-frame {
+        left: -1rem;
+      }
+    }
+    .hero-collage-wrap:hover .hero-secondary-frame {
+      transform: translateY(-6px);
+    }
+    .gallery-photo-box {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FFFBEB, #FFF7ED);
+    }
   </style>
 </head>
 <body class="bg-warmwhite text-ink selection:bg-amber-200 selection:text-ink">
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
   <!-- Toast Notification -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none" aria-live="polite"></div>
+  <div id="toast-container" class="fixed top-20 right-4 z-50 flex flex-col gap-2 pointer-events-none" aria-live="polite"></div>
 
   <!-- Sticky Editorial Navbar -->
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-black/[0.04]" style="background-color:rgba(255,255,255,0.92);z-index:40;">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3" aria-label="Primary Navigation">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2" aria-label="Primary Navigation">
       <!-- Logo Mark -->
-      <a href="#home" id="nav-logo" class="flex items-center gap-3 group focus:outline-none">
+      <a href="#home" id="nav-logo" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
         <span class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z" />
           </svg>
         </span>
         <div class="leading-tight">
-          <span class="font-serif text-lg sm:text-xl font-bold tracking-tight text-ink block">Sweet Family</span>
-          <span class="text-[11px] font-semibold uppercase tracking-widest text-amber-600 block" style="font-size:11px;letter-spacing:0.1em;display:block;">Sharma Parivaar</span>
+          <span class="font-serif text-base sm:text-xl font-bold tracking-tight text-ink block">Sweet Family</span>
+          <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-widest text-amber-600 block" style="letter-spacing:0.08em;display:block;">Sharma Parivaar</span>
         </div>
       </a>
 
       <!-- Centered Desktop Links -->
-      <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-ink/75">
+      <div class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold text-ink/75">
         <a href="#home" class="nav-link hover:text-amber-600 transition-colors">Home</a>
         <a href="#units" class="nav-link hover:text-amber-600 transition-colors">Family Units</a>
         <a href="#leaderboard" class="nav-link hover:text-amber-600 transition-colors">Leaderboard</a>
+        <a href="#festivals" class="nav-link hover:text-amber-600 transition-colors">Festivals</a>
         <a href="#fun-zone" class="nav-link hover:text-amber-600 transition-colors">Fun Zone</a>
+        <a href="#memories" class="nav-link hover:text-amber-600 transition-colors">Memories</a>
       </div>
 
       <!-- Right Actions -->
-      <div class="flex items-center gap-2 sm:gap-3">
+      <div class="flex items-center gap-2">
         <button id="sound-toggle" type="button" aria-pressed="true" title="Toggle Sound FX"
-          class="w-10 h-10 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink/80 hover:text-amber-600 hover:bg-amber-50 transition-colors">
+          class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink/80 hover:text-amber-600 hover:bg-amber-50 transition-colors">
           <span id="sound-icon-on" class="inline-flex">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -280,14 +397,19 @@
           </span>
         </button>
 
+        <button id="nav-login-btn" type="button"
+          class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 sm:py-2.5 rounded-full bg-ink text-white text-xs font-bold shadow-sm hover:bg-ink/90 active:scale-95 transition-all">
+          <span id="nav-login-label">Family Login</span>
+        </button>
+
         <button id="nav-add-notice" type="button"
-          class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs sm:text-sm font-bold shadow-sm hover:shadow-md hover:brightness-105 active:scale-95 transition-all">
+          class="hidden sm:inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs sm:text-sm font-bold shadow-sm hover:shadow-md hover:brightness-105 active:scale-95 transition-all">
           <span>+ Add Notice</span>
         </button>
 
         <!-- Mobile Menu Button -->
         <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false"
-          class="md:hidden w-10 h-10 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink">
+          class="md:hidden w-9 h-9 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
             <line x1="4" y1="12" x2="20" y2="12"></line>
@@ -302,15 +424,27 @@
       <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Home</a>
       <a href="#units" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Family Units</a>
       <a href="#leaderboard" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Leaderboard</a>
+      <a href="#festivals" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Festivals &amp; Events</a>
       <a href="#fun-zone" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Fun Zone</a>
+      <a href="#memories" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Sweet Family Memories</a>
+      <button id="mobile-add-notice-btn" type="button"
+        class="w-full text-left px-4 py-2.5 rounded-xl font-bold text-sm text-amber-700 bg-amber-50">
+        + Add Family Notice
+      </button>
     </div>
   </header>
 
   <!-- MAIN PORTAL VIEW -->
   <main id="portal-view">
-    <!-- 1. Editorial Split Hero Section -->
+    <!-- 1. Editorial Split Hero Section with Real Family Photo Collage + Ambient Texture -->
     <section id="home" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <!-- Subtle Throwback Ambient Photo Texture (opacity 0.06 with warm white fade) -->
+      <img src="./1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
+        class="ambient-photo opacity-[0.06] object-cover object-top"
+        onerror="window.__sfFallbackImg(this, 'ambient')" />
+      <div class="ambient-fade" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <!-- Left Editorial Copy -->
           <div class="lg:col-span-6 space-y-6 sm:space-y-7 reveal is-visible">
@@ -324,8 +458,8 @@
               <span class="text-amber-600 italic font-bold">Sweet Family 2027</span>
             </h1>
 
-            <p class="text-base sm:text-lg text-ink/70 leading-relaxed max-w-xl" style="color:rgba(17,24,39,0.72);line-height:1.65;">
-              One roof, six brothers, and twenty-six vibrant hearts rooted in Mohammadabad, Ghazipur. Celebrate our elders, cheer on the juniors, track family XP, and keep our bond evergreen.
+            <p class="text-base sm:text-lg text-ink/70 leading-relaxed max-w-xl" style="color:rgba(17,24,39,0.75);line-height:1.65;">
+              One roof, six brothers, and twenty-six vibrant hearts rooted in Mohammadabad, Ghazipur. Sign in with your Family Code to track your XP, view your exact lineage, and relive our favourite memories together.
             </p>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-1">
@@ -348,79 +482,76 @@
                 <span>Celebrate 2027</span>
               </button>
             </div>
+
+            <!-- Floating Stat Pills -->
+            <div class="pt-2 flex flex-wrap gap-2.5">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink">
+                <span class="w-2 h-2 rounded-full bg-amber-500" style="width:8px;height:8px;background:#F59E0B;"></span>
+                <span id="hero-members-pill">26 Members</span>
+              </span>
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink">
+                <span class="w-2 h-2 rounded-full bg-orange-500" style="width:8px;height:8px;background:#F97316;"></span>
+                <span>6 Units</span>
+              </span>
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-emerald-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500" style="width:8px;height:8px;background:#10B981;"></span>
+                <span id="hero-xp-pill">Live XP: 5,960</span>
+              </span>
+            </div>
           </div>
 
-          <!-- Right Organic Collage / Graphic Frame -->
+          <!-- Right Organic Masked Collage Frame (Real Family Photos + Warm Amber Ring + Parallax Hover) -->
           <div class="lg:col-span-6 reveal is-visible">
-            <div class="relative mx-auto max-w-lg lg:max-w-none">
-              <div class="hero-arch bg-white p-5 sm:p-8 shadow-editorial soft-ring relative overflow-hidden">
-                <div class="rounded-3xl bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70 p-6 sm:p-8 relative overflow-hidden">
-                  <div class="flex items-center justify-between mb-6">
-                    <div>
-                      <p class="text-[11px] font-bold uppercase tracking-widest text-amber-600" style="font-size:11px;letter-spacing:0.1em;margin:0;">Sharma Parivaar Crest</p>
-                      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5" style="margin:4px 0 0;">6 Brothers · 1 Soul</h2>
-                    </div>
-                    <div class="w-12 h-12 rounded-2xl bg-white shadow-card flex items-center justify-center text-2xl" aria-hidden="true">
-                      🏡
-                    </div>
-                  </div>
+            <div class="relative mx-auto max-w-lg lg:max-w-none hero-collage-wrap">
+              <!-- Primary Main Photo Frame (1000329197.jpg) -->
+              <div class="hero-primary-frame amber-ring bg-white p-2.5 sm:p-3">
+                <div class="relative w-full h-full rounded-[2rem] rounded-bl-[5.5rem] overflow-hidden bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70">
+                  <img id="hero-main-photo" src="./1000329197.jpg" data-filename="1000329197.jpg"
+                    alt="Sweet Family — Sharma Parivaar Full Family Group Photo"
+                    class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500 cursor-pointer"
+                    onerror="window.__sfFallbackImg(this, 'hero-main')" />
 
-                  <!-- Stylized 6-Unit Family Tree Visual -->
-                  <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-card soft-ring space-y-4">
-                    <div class="flex items-center justify-between pb-3 border-b border-black/[0.05]">
-                      <div class="flex items-center gap-3">
-                        <span class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-white font-serif font-bold flex items-center justify-center shadow-sm">दा</span>
-                        <div>
-                          <p class="font-serif font-bold text-ink text-sm sm:text-base" style="margin:0;">दादा जी · Root Patriarch</p>
-                          <p class="text-xs text-ink/60" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Grand Legend · Level 4</p>
+                  <!-- Clean Editorial Fallback if 1000329197.jpg is not uploaded yet -->
+                  <div id="hero-main-fallback" class="hidden w-full h-full p-6 sm:p-8 flex flex-col justify-between">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p class="text-[11px] font-bold uppercase tracking-widest text-amber-600" style="margin:0;">Sharma Parivaar Crest</p>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1" style="margin:4px 0 0;">6 Brothers · 1 Soul</h2>
+                      </div>
+                      <span class="w-12 h-12 rounded-2xl bg-white shadow-card flex items-center justify-center text-2xl" aria-hidden="true">🏡</span>
+                    </div>
+                    <div class="bg-white/95 rounded-2xl p-4 shadow-card soft-ring space-y-3">
+                      <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-white font-serif font-bold flex items-center justify-center">दा</span>
+                          <div>
+                            <p class="font-serif font-bold text-ink text-sm" style="margin:0;">दादा जी · Root Elder</p>
+                            <p class="text-xs text-ink/60" style="margin:0;">6 Brothers ke Pitaji</p>
+                          </div>
                         </div>
+                        <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">500 XP</span>
                       </div>
-                      <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">500 XP</span>
-                    </div>
-
-                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs" style="margin-top:12px;">
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #1</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Bade Papa (4)</p>
-                      </div>
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #2</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Manoj Sharma (5)</p>
-                      </div>
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #3</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Chotu Chacha (5)</p>
-                      </div>
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #4</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Shiv Chacha (4)</p>
-                      </div>
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #5</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Bablu Chacha (5)</p>
-                      </div>
-                      <div class="p-2.5 rounded-xl bg-warmwhite soft-ring" style="padding:10px;">
-                        <p class="font-bold text-ink" style="margin:0;">Unit #6</p>
-                        <p class="text-ink/60 truncate" style="margin:2px 0 0;color:rgba(17,24,39,0.6);">Sonu Chacha (2)</p>
-                      </div>
+                      <p class="text-[11px] text-ink/60" style="margin:0;">Sweet Family Together · 1000329197.jpg</p>
                     </div>
                   </div>
 
-                  <!-- Floating Stat Pills -->
-                  <div class="mt-6 flex flex-wrap gap-2.5" style="margin-top:20px;">
-                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card text-xs font-bold text-ink">
-                      <span class="w-2 h-2 rounded-full bg-amber-500" style="width:8px;height:8px;background:#F59E0B;"></span>
-                      <span id="hero-members-pill">26 Members</span>
-                    </span>
-                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card text-xs font-bold text-ink">
-                      <span class="w-2 h-2 rounded-full bg-orange-500" style="width:8px;height:8px;background:#F97316;"></span>
-                      <span>6 Units</span>
-                    </span>
-                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card text-xs font-bold text-emerald-700">
-                      <span class="w-2 h-2 rounded-full bg-emerald-500" style="width:8px;height:8px;background:#10B981;"></span>
-                      <span id="hero-xp-pill">Live XP: 5,960</span>
-                    </span>
+                  <!-- Caption Pill on Primary Frame -->
+                  <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 shadow-card text-[11px] font-bold text-ink">
+                    Sharma Parivaar · 26 Strong
                   </div>
+                </div>
+              </div>
+
+              <!-- Secondary Overlapping Photo (1000329186.jpg - Family Selfie with Sonu Chacha) -->
+              <div class="hero-secondary-frame amber-ring shadow-editorial cursor-pointer">
+                <img id="hero-selfie-photo" src="./1000329186.jpg" data-filename="1000329186.jpg"
+                  alt="Family Selfie with Sonu Chacha"
+                  class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300"
+                  onerror="window.__sfFallbackImg(this, 'hero-selfie')" />
+                <div id="hero-selfie-fallback" class="hidden w-full h-full bg-gradient-to-br from-amber-100 to-orange-50 p-3 flex flex-col items-center justify-center text-center">
+                  <span class="w-9 h-9 rounded-full bg-ink text-white font-serif font-bold text-xs flex items-center justify-center mb-1.5">SC</span>
+                  <p class="font-serif text-xs font-bold text-ink" style="margin:0;">Sonu Chacha &amp; Parivaar</p>
+                  <p class="text-[10px] text-amber-700 font-semibold" style="margin:2px 0 0;">1000329186.jpg</p>
                 </div>
               </div>
             </div>
@@ -501,7 +632,7 @@
             <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">Sharma Parivaar Directory</p>
             <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Our 6 Family Units &amp; 26 Members</h2>
             <p class="text-sm sm:text-base text-ink/65 mt-2 max-w-2xl" style="color:rgba(17,24,39,0.65);">
-              Tap any member card or the orange <span class="font-bold text-amber-600">+</span> button to open their shareable full-screen profile, award XP, or call/WhatsApp directly.
+              Every card displays exact family lineage. Tap any member or the orange <span class="font-bold text-amber-600">+</span> corner button to open their shareable profile, award XP, or call/WhatsApp directly.
             </p>
           </div>
 
@@ -511,7 +642,7 @@
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input id="member-search" type="search" placeholder="Search name, role, unit, or phone..."
+            <input id="member-search" type="search" placeholder="Search name, lineage, unit, or phone..."
               class="w-full pl-11 pr-4 py-3 rounded-full bg-white shadow-card soft-ring text-sm text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-amber-400"
               style="padding-left:44px;padding-right:16px;" />
           </div>
@@ -566,7 +697,7 @@
                 <tr class="text-[11px] font-bold uppercase tracking-wider text-ink/50 bg-warmwhite/80">
                   <th class="py-3.5 px-5">Rank</th>
                   <th class="py-3.5 px-5">Member</th>
-                  <th class="py-3.5 px-5">Unit</th>
+                  <th class="py-3.5 px-5">Unit &amp; Lineage</th>
                   <th class="py-3.5 px-5">RPG Badge</th>
                   <th class="py-3.5 px-5">Level</th>
                   <th class="py-3.5 px-5 text-right">XP</th>
@@ -579,8 +710,67 @@
       </div>
     </section>
 
-    <!-- 5. Fun Zone: Spin Wheel, Notice Board & Data Backup -->
-    <section id="fun-zone" class="py-14 sm:py-20">
+    <!-- 5. Dedicated Festivals & Events 2027 Notice Board -->
+    <section id="festivals" class="py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">2027 Parivaar Calendar</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Festivals &amp; Family Events</h2>
+            <p class="text-sm sm:text-base text-ink/65 mt-2 max-w-2xl" style="color:rgba(17,24,39,0.65);">
+              Upcoming Indian festivals and Sharma Parivaar milestones for 2027. Logged-in Admins (<span class="font-semibold text-ink">Sonu Chacha</span>, <span class="font-semibold text-ink">Aniket Bhaiya</span>, <span class="font-semibold text-ink">Anjani Sharma</span>) can post or remove custom events.
+            </p>
+          </div>
+
+          <div id="festival-admin-controls" class="flex flex-wrap items-center gap-2.5"></div>
+        </div>
+
+        <!-- Admin Add Festival Form -->
+        <form id="festival-form" class="hidden mb-8 bg-white rounded-3xl p-6 sm:p-8 shadow-editorial soft-ring space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-xl font-bold text-ink">Add Festival or Family Event</h3>
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Admin Action</span>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div>
+              <label for="festival-title" class="block text-xs font-bold text-ink/70 mb-1">Event / Festival Name</label>
+              <input id="festival-title" type="text" required maxlength="80" placeholder="e.g., Diwali Puja &amp; Dinner"
+                class="w-full px-4 py-2.5 rounded-xl bg-warmwhite soft-ring text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+            </div>
+            <div>
+              <label for="festival-date" class="block text-xs font-bold text-ink/70 mb-1">Date (2027)</label>
+              <input id="festival-date" type="date" required value="2027-04-15"
+                class="w-full px-4 py-2.5 rounded-xl bg-warmwhite soft-ring text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+            </div>
+            <div>
+              <label for="festival-category" class="block text-xs font-bold text-ink/70 mb-1">Category</label>
+              <select id="festival-category"
+                class="w-full px-4 py-2.5 rounded-xl bg-warmwhite soft-ring text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+                <option value="Festival">Festival</option>
+                <option value="Family Celebration">Family Celebration</option>
+                <option value="Family Anniversary">Family Anniversary</option>
+                <option value="Pooja &amp; Tradition">Pooja &amp; Tradition</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="festival-desc" class="block text-xs font-bold text-ink/70 mb-1">Celebration Notes</label>
+            <textarea id="festival-desc" rows="2" required maxlength="240" placeholder="Time, terrace/courtyard plan, or special dishes..."
+              class="w-full px-4 py-2.5 rounded-xl bg-warmwhite soft-ring text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"></textarea>
+          </div>
+          <div class="flex items-center justify-end gap-2">
+            <button id="cancel-festival-btn" type="button" class="px-4 py-2 rounded-full text-xs font-bold text-ink/60 hover:text-ink">Cancel</button>
+            <button type="submit" class="px-6 py-2.5 rounded-full bg-ink text-white text-xs font-bold">Save Festival Event</button>
+          </div>
+        </form>
+
+        <!-- Festivals Grid -->
+        <div id="festivals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal"></div>
+      </div>
+    </section>
+
+    <!-- 6. Fun Zone: Spin Wheel, Ghar Khabar Notice Board & Data Backup -->
+    <section id="fun-zone" class="py-14 sm:py-20 bg-white/60 border-t border-black/[0.04]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div class="text-center max-w-2xl mx-auto reveal">
           <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">Weekend Energy &amp; Updates</p>
@@ -663,7 +853,7 @@
             <p class="text-xs font-bold uppercase tracking-wider text-amber-600">LocalStorage Backup</p>
             <h3 class="font-serif text-xl font-bold text-ink">Export or Restore Family Portal Data</h3>
             <p class="text-xs sm:text-sm text-ink/60 mt-1">
-              Save all XP updates, custom bios, activity logs, and notices as a JSON file, or import a backup anytime.
+              Save all XP updates, custom bios, activity logs, festivals, and notices as a JSON file, or import a backup anytime.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2.5">
@@ -684,12 +874,41 @@
         </div>
       </div>
     </section>
+
+    <!-- 7. Sweet Family Memories & Moments Gallery Section -->
+    <section id="memories" class="relative py-14 sm:py-20 overflow-hidden border-t border-black/[0.04]">
+      <!-- Ambient Throwback Texture Strip -->
+      <img src="./1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
+        class="ambient-photo opacity-[0.06] object-cover object-top"
+        onerror="window.__sfFallbackImg(this, 'ambient')" />
+      <div class="ambient-fade" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">Captured Moments</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Sweet Family Memories</h2>
+            <p class="text-sm sm:text-base text-ink/65 mt-2 max-w-2xl" style="color:rgba(17,24,39,0.65);">
+              Real portraits, Raksha Bandhan celebrations, Mehndi smiles, and timeless group moments from our Sharma Parivaar album. Tap any photo to zoom in.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink shrink-0">
+            <span class="w-2 h-2 rounded-full bg-amber-500" style="width:8px;height:8px;background:#F59E0B;"></span>
+            <span>10 Album Photos · Click to Zoom</span>
+          </span>
+        </div>
+
+        <div id="memories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- DEDICATED FULL-SCREEN PROFILE VIEW (#member=id) -->
   <section id="profile-view" class="hidden min-h-[calc(100vh-5rem)] py-8 sm:py-12" aria-label="Member Profile">
     <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="flex items-center justify-between gap-3 mb-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
         <button id="back-to-portal-btn" type="button"
           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white shadow-card soft-ring text-xs sm:text-sm font-bold text-ink hover:bg-amber-50 transition-all">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -699,18 +918,132 @@
           <span>Back to Family</span>
         </button>
 
-        <button id="copy-profile-link-btn" type="button"
-          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-amber-50 text-amber-700 text-xs sm:text-sm font-bold hover:bg-amber-100 transition-all">
-          <span>Share WhatsApp Link</span>
-        </button>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="profile-switch-logout-btn" type="button"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-ink text-white text-xs sm:text-sm font-bold hover:bg-ink/90 transition-all">
+            <span>Switch Member / Logout</span>
+          </button>
+
+          <button id="copy-profile-link-btn" type="button"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-amber-50 text-amber-700 text-xs sm:text-sm font-bold hover:bg-amber-100 transition-all">
+            <span>Share WhatsApp Link</span>
+          </button>
+        </div>
       </div>
 
       <div id="profile-card-container" class="bg-white rounded-3xl shadow-editorial soft-ring overflow-hidden"></div>
     </div>
   </section>
 
+  <!-- FAMILY CODE LOGIN MODAL / GATE -->
+  <div id="login-modal" class="hidden modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="bg-white rounded-3xl shadow-editorial soft-ring w-full max-w-md p-6 sm:p-8 relative overflow-hidden">
+      <div class="flex items-start justify-between gap-3 mb-5">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-[11px] font-bold uppercase tracking-wider">
+            Sharma Parivaar Access
+          </span>
+          <h2 id="login-modal-title" class="font-serif text-2xl sm:text-3xl font-extrabold text-ink mt-2">
+            Family Code Login
+          </h2>
+          <p class="text-xs sm:text-sm text-ink/65 mt-1">
+            Select your name from our 26 family members and enter the 2027 Family Code to unlock your floating profile dock.
+          </p>
+        </div>
+        <button id="close-login-modal-btn" type="button" aria-label="Close login modal"
+          class="w-9 h-9 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink/60 hover:text-ink font-bold shrink-0">
+          ×
+        </button>
+      </div>
+
+      <form id="login-form" class="space-y-4">
+        <div class="relative">
+          <label for="login-member-input" class="block text-xs font-bold uppercase tracking-wider text-ink/65 mb-1.5">
+            Your Name (26 Members)
+          </label>
+          <input id="login-member-input" type="text" autocomplete="off" placeholder="Type or select your name (e.g., Anjani Sharma)..."
+            class="w-full px-4 py-3 rounded-2xl bg-warmwhite soft-ring text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          <input id="login-member-id" type="hidden" value="" />
+
+          <div id="login-member-dropdown"
+            class="hidden absolute left-0 right-0 mt-1.5 bg-white rounded-2xl shadow-editorial soft-ring max-h-56 overflow-y-auto z-50 divide-y divide-black/[0.04]"
+            role="listbox" aria-label="Family Members">
+          </div>
+        </div>
+
+        <div id="login-selected-preview" class="hidden p-3 rounded-2xl bg-amber-50 flex items-center justify-between gap-2 text-xs">
+          <div>
+            <p id="login-selected-name" class="font-serif font-bold text-ink text-sm"></p>
+            <p id="login-selected-meta" class="text-ink/70 mt-0.5"></p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-white text-amber-700 font-bold shrink-0">Selected</span>
+        </div>
+
+        <div>
+          <label for="login-code-input" class="block text-xs font-bold uppercase tracking-wider text-ink/65 mb-1.5">
+            Family Code
+          </label>
+          <input id="login-code-input" type="password" autocomplete="off" placeholder="Enter Family Code (default: SWEET2027)"
+            class="w-full px-4 py-3 rounded-2xl bg-warmwhite soft-ring text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-amber-400" />
+        </div>
+
+        <p id="login-error" class="hidden text-xs font-bold text-orange-600 bg-orange-50 px-3.5 py-2.5 rounded-xl" role="alert"></p>
+
+        <button type="submit"
+          class="w-full py-3.5 rounded-full bg-ink text-white text-sm font-bold shadow-editorial hover:bg-ink/90 active:scale-95 transition-all">
+          Unlock Sweet Family Portal
+        </button>
+
+        <button id="login-guest-btn" type="button"
+          class="w-full py-2 text-xs font-semibold text-ink/55 hover:text-ink transition-colors">
+          Browse as Guest for now
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX VIEWER MODAL -->
+  <div id="lightbox-modal" class="hidden lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-editorial overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-black/[0.05]">
+        <div>
+          <p id="lightbox-counter" class="text-[11px] font-bold uppercase tracking-wider text-amber-600" style="margin:0;">1 / 10</p>
+          <h3 id="lightbox-caption" class="font-serif text-lg font-bold text-ink" style="margin:2px 0 0;">Sweet Family Together</h3>
+        </div>
+        <button id="lightbox-close-btn" type="button" aria-label="Close photo viewer"
+          class="w-9 h-9 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink font-bold hover:bg-amber-50">
+          ×
+        </button>
+      </div>
+
+      <div class="relative bg-warmwhite flex items-center justify-center p-3 sm:p-6" style="min-height:280px;max-height:72vh;">
+        <img id="lightbox-img" src="" alt="" class="max-h-[64vh] w-auto rounded-2xl object-contain shadow-card"
+          onerror="window.__sfFallbackImg(this, 'lightbox')" />
+        <div id="lightbox-fallback" class="hidden py-16 px-6 text-center">
+          <div class="w-16 h-16 mx-auto rounded-3xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-3">📸</div>
+          <p id="lightbox-fallback-title" class="font-serif text-xl font-bold text-ink"></p>
+          <p id="lightbox-fallback-file" class="text-xs text-ink/60 mt-1"></p>
+        </div>
+
+        <button id="lightbox-prev-btn" type="button" aria-label="Previous photo"
+          class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white shadow-editorial soft-ring flex items-center justify-center text-ink font-bold hover:bg-amber-50"
+          style="transform:translateY(-50%);">
+          ‹
+        </button>
+        <button id="lightbox-next-btn" type="button" aria-label="Next photo"
+          class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white shadow-editorial soft-ring flex items-center justify-center text-ink font-bold hover:bg-amber-50"
+          style="transform:translateY(-50%);">
+          ›
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING BOTTOM-RIGHT PROFILE DOCK -->
+  <aside id="floating-dock" class="dock-shell" aria-label="Logged-in Member Dock"></aside>
+
   <!-- Editorial Footer -->
-  <footer class="border-t border-black/[0.05] bg-white py-10">
+  <footer class="border-t border-black/[0.05] bg-white py-10 pb-24 sm:pb-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink/60">
       <div class="flex items-center gap-2.5">
         <span class="w-7 h-7 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-white font-serif font-bold flex items-center justify-center text-xs">S</span>
@@ -725,164 +1058,329 @@
     (function () {
       'use strict';
 
+      // Configurable Family Code (Admins can update this anytime)
+      const FAMILY_CODE = 'SWEET2027';
       const STORAGE_KEY = 'sweet_family_sharma_parivaar_v1';
+      const AUTH_STORAGE_KEY = 'sweet_family_logged_in_member_v1';
+      const DOCK_COLLAPSED_KEY = 'sweet_family_dock_collapsed_v1';
 
+      // Family Album Photos (tries ./<file>, then ./images/<file>, then clean fallback)
+      const MEMORY_PHOTOS = [
+        { file: '1000329197.jpg', caption: 'Sweet Family Together', tag: 'Group Portrait' },
+        { file: '1000329186.jpg', caption: 'Fun Times & Smiles', tag: 'With Sonu Chacha' },
+        { file: '1000242617.jpg', caption: 'Throwback Family Memory', tag: 'Golden Archive' },
+        { file: '1000264700.jpg', caption: 'Raksha Bandhan Special', tag: 'Festival Moment' },
+        { file: '1000264693.jpg', caption: 'Raksha Bandhan Celebration', tag: 'Festival Joy' },
+        { file: '1000264695.jpg', caption: 'Festival Sweets & Love', tag: 'Festive Mithai' },
+        { file: '1000288284.jpg', caption: 'Mehndi Function Vibes', tag: 'Celebration' },
+        { file: '1000331731.jpg', caption: 'Rooftop Vibes — Anjani', tag: 'Unit #2' },
+        { file: '1000288541.jpg', caption: 'Portrait — Anjani Sharma', tag: 'Tech Wizard' },
+        { file: '1000348581.jpg', caption: 'Anjani Sharma', tag: 'Adhyaksh' }
+      ];
+
+      const ANJANI_MOMENTS = [
+        { file: '1000288541.jpg', caption: 'Portrait — Anjani Sharma' },
+        { file: '1000288284.jpg', caption: 'Mehndi Function Vibes' },
+        { file: '1000331731.jpg', caption: 'Rooftop Vibes — Anjani' },
+        { file: '1000348581.jpg', caption: 'Anjani Sharma' }
+      ];
+
+      // Smart onerror handler: 1) try ./images/<filename>, 2) optional secondary photo, 3) graceful clean fallback
+      window.__sfFallbackImg = function (img, mode) {
+        const filename = img.dataset.filename || '';
+        if (filename && !img.dataset.triedImagesDir) {
+          img.dataset.triedImagesDir = '1';
+          img.src = './images/' + filename;
+          return;
+        }
+        const altFile = img.dataset.altFilename || '';
+        if (altFile && !img.dataset.triedAlt) {
+          img.dataset.triedAlt = '1';
+          img.dataset.filename = altFile;
+          delete img.dataset.triedImagesDir;
+          img.src = './' + altFile;
+          return;
+        }
+        img.classList.add('hidden');
+        if (mode === 'hero-main') {
+          const fb = document.getElementById('hero-main-fallback');
+          if (fb) fb.classList.remove('hidden');
+        } else if (mode === 'hero-selfie') {
+          const fb = document.getElementById('hero-selfie-fallback');
+          if (fb) fb.classList.remove('hidden');
+        } else if (mode === 'lightbox') {
+          const fb = document.getElementById('lightbox-fallback');
+          if (fb) fb.classList.remove('hidden');
+        } else if (mode === 'avatar') {
+          const sibling = img.nextElementSibling;
+          if (sibling) sibling.classList.remove('hidden');
+        } else if (mode === 'card-fallback') {
+          const sibling = img.nextElementSibling;
+          if (sibling) sibling.classList.remove('hidden');
+        }
+      };
+
+      function createAvatarBox(member, boxClass) {
+        const wrap = document.createElement('div');
+        wrap.className = `${boxClass} relative overflow-hidden bg-ink text-white font-serif font-bold flex items-center justify-center shrink-0`;
+
+        if (member.avatarPhoto) {
+          const img = document.createElement('img');
+          img.src = './' + member.avatarPhoto;
+          img.dataset.filename = member.avatarPhoto;
+          if (member.id === 'anjani-sharma') {
+            img.dataset.altFilename = '1000348581.jpg';
+          }
+          img.alt = member.name;
+          img.className = 'w-full h-full object-cover object-top';
+          img.onerror = function () { window.__sfFallbackImg(img, 'avatar'); };
+
+          const initialsFallback = document.createElement('span');
+          initialsFallback.className = 'hidden w-full h-full flex items-center justify-center';
+          initialsFallback.textContent = getInitials(member.name);
+
+          wrap.append(img, initialsFallback);
+        } else {
+          wrap.textContent = getInitials(member.name);
+        }
+        return wrap;
+      }
+
+      // Exact 26 Members with Exact Lineage ("Kiske Bete / Beti / Patni")
       const DEFAULT_MEMBERS = [
         {
-          id: 'dada-ji', name: 'दादा जी', unit: 'Root', unitLabel: 'Root Patriarch',
+          id: 'dada-ji', name: 'दादा जी', unit: 'Root', unitLabel: 'Root Elder',
+          lineage: 'Root Elder • 6 Brothers ke Pitaji',
           badge: 'Grand Legend', xp: 500, level: 4, roles: ['Senior'], dob: '', phone: '',
           bio: 'The guiding light and pillar of wisdom for all 6 brothers and 26 members in Mohammadabad, Ghazipur.',
           goal2027: 'Keep all six units united with blessings, health, and evening family stories.'
         },
         {
           id: 'bade-papa', name: 'Bade Papa', unit: 'Unit #1', unitLabel: 'Unit #1 · Bade Papa',
+          lineage: 'S/o दादा जी',
           badge: 'Senior Pillar', xp: 400, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Eldest brother leading Unit #1 with steady wisdom, warmth, and care for the entire Sharma Parivaar.',
           goal2027: 'Lead our annual Sharma Parivaar gathering in Mohammadabad.'
         },
         {
           id: 'suman-sharma', name: 'Suman Sharma', unit: 'Unit #1', unitLabel: 'Unit #1 · Bade Papa',
+          lineage: 'W/o Bade Papa',
           badge: 'Care Queen', xp: 400, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Heart of hospitality in Unit #1, always making sure everyone feels loved and well-fed.',
           goal2027: 'Host memorable festival feasts for all 26 family members.'
         },
         {
           id: 'ankit-bhaiya', name: 'Ankit Bhaiya', unit: 'Unit #1', unitLabel: 'Unit #1 · Bade Papa',
+          lineage: 'S/o Bade Papa & Suman Sharma',
           badge: 'Chill Master', xp: 150, level: 2, roles: [], dob: '', phone: '',
           bio: 'Calm, dependable, and always ready with good humor during family get-togethers.',
           goal2027: 'Level up career milestones and plan a family road trip.'
         },
         {
           id: 'aniket-bhaiya', name: 'Aniket Bhaiya', unit: 'Unit #1', unitLabel: 'Unit #1 · Bade Papa',
+          lineage: 'S/o Bade Papa & Suman Sharma',
           badge: 'Group Admin', xp: 250, level: 3, roles: ['Admin'], dob: '', phone: '',
           bio: 'Keeping the family connected, organized, and energized across generations.',
           goal2027: 'Coordinate weekend family activities and milestone celebrations.'
         },
         {
           id: 'manoj-sharma', name: 'Manoj Sharma', unit: 'Unit #2', unitLabel: 'Unit #2 · Manoj Sharma',
+          lineage: 'S/o दादा जी',
           badge: 'Pillar of House', xp: 400, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Dedicated, principled, and a rock-solid support system for Unit #2 and the whole Parivaar.',
           goal2027: 'Support every youngster in achieving their 2027 dreams.'
         },
         {
           id: 'seema-sharma', name: 'Seema Sharma', unit: 'Unit #2', unitLabel: 'Unit #2 · Manoj Sharma',
+          lineage: 'W/o Manoj Sharma',
           badge: 'MasterChef', xp: 450, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Master of flavours and warmth — every dish from her kitchen brings the whole family together.',
           goal2027: 'Pass down signature family recipes to the next generation.'
         },
         {
           id: 'amit-sharma', name: 'Amit Sharma', unit: 'Unit #2', unitLabel: 'Unit #2 · Manoj Sharma',
+          lineage: 'S/o Manoj Sharma & Seema Sharma',
           badge: 'Squad Pro', xp: 220, level: 2, roles: [], dob: '17-07-2008', phone: '9335904011',
           bio: 'Energetic squad pro of Unit #2, always bringing enthusiasm and team spirit.',
           goal2027: 'Excel in studies, fitness, and reach Level 3 Legend status.'
         },
         {
           id: 'anjani-sharma', name: 'Anjani Sharma', unit: 'Unit #2', unitLabel: 'Unit #2 · Manoj Sharma',
+          lineage: 'S/o Manoj Sharma & Seema Sharma',
+          avatarPhoto: '1000331731.jpg',
           badge: 'Tech Wizard / Adhyaksh', xp: 250, level: 3, roles: ['Admin'], dob: '', phone: '',
           bio: 'Portal architect and Tech Wizard keeping Sweet Family — Sharma Parivaar thriving online.',
           goal2027: 'Build digital memories and keep the Sharma Parivaar portal shining.'
         },
         {
           id: 'anchal-sakshi', name: 'Anchal / Sakshi', unit: 'Unit #2', unitLabel: 'Unit #2 · Manoj Sharma',
+          lineage: 'D/o Manoj Sharma & Seema Sharma',
           badge: 'Rising Star', xp: 150, level: 2, roles: ['Junior'], dob: '', phone: '',
           bio: 'Bright, creative, and full of positive energy in Unit #2.',
           goal2027: 'Shine bright in academics and creative hobbies in 2027.'
         },
         {
           id: 'chotu-chacha', name: 'Chotu Chacha', unit: 'Unit #3', unitLabel: 'Unit #3 · Chotu Chacha',
+          lineage: 'S/o दादा जी',
           badge: 'Fun & Chai Officer', xp: 200, level: 2, roles: ['Senior'], dob: '', phone: '+91 79058 12298',
           bio: 'Official Fun & Chai Officer — no evening in Mohammadabad is complete without his laughter and chai.',
           goal2027: 'Keep the chai flowing and spirits high every weekend.'
         },
         {
           id: 'geeta', name: 'Geeta', unit: 'Unit #3', unitLabel: 'Unit #3 · Chotu Chacha',
+          lineage: 'W/o Chotu Chacha',
           badge: 'Hospitality Star', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Graceful and welcoming, making every guest and relative feel right at home.',
           goal2027: 'Organize joyful family get-togethers and festive celebrations.'
         },
         {
           id: 'anshika', name: 'Anshika', unit: 'Unit #3', unitLabel: 'Unit #3 · Chotu Chacha',
+          lineage: 'D/o Chotu Chacha & Geeta',
           badge: 'Creative Spark', xp: 120, level: 2, roles: ['Junior'], dob: '', phone: '',
           bio: 'Imaginative and lively, bringing fresh ideas and smiles to Unit #3.',
           goal2027: 'Explore new art and learning adventures throughout 2027.'
         },
         {
           id: 'anushka', name: 'Anushka', unit: 'Unit #3', unitLabel: 'Unit #3 · Chotu Chacha',
+          lineage: 'D/o Chotu Chacha & Geeta',
           badge: 'Bright Vibe', xp: 100, level: 2, roles: ['Junior'], dob: '', phone: '',
           bio: 'Cheerful and curious, spreading bright vibes wherever she goes.',
           goal2027: 'Learn new skills and earn more family XP!'
         },
         {
           id: 'chotu-badmash', name: 'Chotu Badmash', unit: 'Unit #3', unitLabel: 'Unit #3 · Chotu Chacha',
+          lineage: 'S/o Chotu Chacha & Geeta',
           badge: 'Mini Boss', xp: 80, level: 1, roles: ['Junior'], dob: '', phone: '',
           bio: 'The playful Mini Boss of Unit #3 who keeps everyone on their toes with endless energy.',
           goal2027: 'Level up to Level 2 while winning weekend games!'
         },
         {
           id: 'shiv-chacha', name: 'Shiv Chacha', unit: 'Unit #4', unitLabel: 'Unit #4 · Shiv Chacha',
+          lineage: 'S/o दादा जी',
           badge: 'Reliable Hero', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Always the first to step up whenever the family needs a helping hand.',
           goal2027: 'Strengthen family bonds and mentor the younger squad.'
         },
         {
           id: 'sanju-sharma', name: 'Sanju Sharma', unit: 'Unit #4', unitLabel: 'Unit #4 · Shiv Chacha',
+          lineage: 'W/o Shiv Chacha',
           badge: 'Warm Heart', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Kind-hearted and thoughtful, bringing calm and affection to Unit #4.',
           goal2027: 'Create peaceful, joyful moments for the whole Parivaar.'
         },
         {
           id: 'brijesh', name: 'Brijesh', unit: 'Unit #4', unitLabel: 'Unit #4 · Shiv Chacha',
+          lineage: 'S/o Shiv Chacha & Sanju Sharma',
           badge: 'Active Bro', xp: 120, level: 2, roles: [], dob: '', phone: '',
           bio: 'Always active, helpful, and ready for any family task or cricket match.',
           goal2027: 'Stay fit, focused, and climb the 2027 XP leaderboard.'
         },
         {
           id: 'kartik', name: 'Kartik', unit: 'Unit #4', unitLabel: 'Unit #4 · Shiv Chacha',
+          lineage: 'S/o Shiv Chacha & Sanju Sharma',
           badge: 'Rising Player', xp: 100, level: 2, roles: ['Junior'], dob: '', phone: '',
           bio: 'Ambitious rising player of Unit #4 with big energy and curiosity.',
           goal2027: 'Score high in school and family challenges.'
         },
         {
           id: 'bablu-chacha', name: 'Bablu Chacha', unit: 'Unit #5', unitLabel: 'Unit #5 · Bablu Chacha',
+          lineage: 'S/o दादा जी',
           badge: 'Smile Maker', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Guaranteed to bring a smile to every room he walks into.',
           goal2027: 'Keep the laughter echoing across all 6 family units.'
         },
         {
           id: 'pallavi-sharma', name: 'Pallavi Sharma', unit: 'Unit #5', unitLabel: 'Unit #5 · Bablu Chacha',
+          lineage: 'W/o Bablu Chacha',
           badge: 'Grace Star', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '',
           bio: 'Balances grace, care, and warmth effortlessly in Unit #5.',
           goal2027: 'Nurture happy traditions and family togetherness in 2027.'
         },
         {
           id: 'ansh', name: 'Ansh', unit: 'Unit #5', unitLabel: 'Unit #5 · Bablu Chacha',
+          lineage: 'S/o Bablu Chacha & Pallavi Sharma',
           badge: 'Young Champ', xp: 100, level: 2, roles: ['Junior'], dob: '', phone: '',
           bio: 'Energetic young champ of Unit #5, always ready to play and learn.',
           goal2027: 'Reach Level 3 and win the weekend spin challenge.'
         },
         {
           id: 'aditi', name: 'Aditi', unit: 'Unit #5', unitLabel: 'Unit #5 · Bablu Chacha',
+          lineage: 'D/o Bablu Chacha & Pallavi Sharma',
           badge: 'Sweet Star', xp: 90, level: 1, roles: ['Junior'], dob: '', phone: '',
           bio: 'Sweet, cheerful, and adored by everyone across the Parivaar.',
           goal2027: 'Have a joyful, creative 2027!'
         },
         {
           id: 'chine-aishwarya', name: 'Chine / Aishwarya', unit: 'Unit #5', unitLabel: 'Unit #5 · Bablu Chacha',
+          lineage: 'S/o Bablu Chacha & Pallavi Sharma',
           badge: 'Tiny Rocket', xp: 80, level: 1, roles: ['Junior'], dob: '', phone: '',
           bio: 'Full of spark and speed — our Tiny Rocket of Unit #5!',
           goal2027: 'Grow, play, and collect lots of XP stars.'
         },
         {
           id: 'sonu-chacha', name: 'Sonu Chacha', unit: 'Unit #6', unitLabel: 'Unit #6 · Sonu Chacha',
+          lineage: 'S/o दादा जी',
           badge: 'Group Leader / WhatsApp Admin', xp: 300, level: 3, roles: ['Admin', 'Senior'], dob: '', phone: '',
           bio: 'Command center of the family WhatsApp group and spirited leader of Unit #6.',
           goal2027: 'Keep all 26 members informed, united, and celebrating together.'
         },
         {
           id: 'chandni-chachi-ji', name: 'Chandni / Chachi Ji', unit: 'Unit #6', unitLabel: 'Unit #6 · Sonu Chacha',
+          lineage: 'W/o Sonu Chacha',
           badge: 'Harmony Star', xp: 250, level: 3, roles: ['Senior'], dob: '', phone: '+91 70072 88321',
           bio: 'Brings harmony, warmth, and thoughtful care to Unit #6 and the whole Sharma Parivaar.',
           goal2027: 'Celebrate every milestone of 2027 with love and peace.'
+        }
+      ];
+
+      const DEFAULT_FESTIVALS = [
+        {
+          id: 'fest-ny-2027',
+          title: 'Happy New Year 2027',
+          date: '2027-01-01',
+          category: 'Family Celebration',
+          author: 'Sonu Chacha',
+          description: 'Morning blessings from दादा जी, special chai & mithai together across all 6 units in Mohammadabad.'
+        },
+        {
+          id: 'fest-makar-sankranti',
+          title: 'Makar Sankranti & Khichdi Milan',
+          date: '2027-01-14',
+          category: 'Festival',
+          author: 'Aniket Bhaiya',
+          description: 'Til-gud treats, terrace kite flying with the junior squad, and a grand family khichdi lunch.'
+        },
+        {
+          id: 'fest-anniversary',
+          title: 'Sharma Parivaar Family Anniversary',
+          date: '2027-02-14',
+          category: 'Family Anniversary',
+          author: 'Anjani Sharma',
+          description: 'Celebrating 6 Brothers and 26 Members united together — group portrait & evening feast!'
+        },
+        {
+          id: 'fest-holi',
+          title: 'Holi Milan & Gujiya Feast',
+          date: '2027-03-22',
+          category: 'Festival',
+          author: 'Sonu Chacha',
+          description: 'Organic gulal, dhol & DJ Night in the courtyard, and Seema Sharma’s signature gujiya platter.'
+        },
+        {
+          id: 'fest-rakhi',
+          title: 'Raksha Bandhan 2027',
+          date: '2027-08-17',
+          category: 'Festival',
+          author: 'Aniket Bhaiya',
+          description: 'Sisters & brothers celebration with sweets, blessings, and surprise gifts across all 6 units.'
+        },
+        {
+          id: 'fest-diwali',
+          title: 'Diwali & Lakshmi Puja',
+          date: '2027-10-29',
+          category: 'Festival',
+          author: 'Anjani Sharma',
+          description: 'Whole house illuminated with diyas, evening Lakshmi Puja with दादा जी, and festive dinner.'
         }
       ];
 
@@ -892,7 +1390,7 @@
           title: 'Welcome to Sweet Family 2027 Portal!',
           author: 'Anjani Sharma',
           date: 'Jan 01, 2027',
-          body: 'All 6 Brothers and 26 Members of Sharma Parivaar (Mohammadabad, Ghazipur) are live! Open any profile to share on WhatsApp or award XP.'
+          body: 'Sign in with Family Code SWEET2027 to see your floating bottom-right profile dock, lineage, and real Sweet Family photo album!'
         },
         {
           id: 'n-2',
@@ -904,21 +1402,34 @@
       ];
 
       let state = loadState();
+      let loggedInMemberId = loadLoggedInId();
+      let dockCollapsed = loadDockCollapsed();
       let activeFilter = 'All';
       let searchQuery = '';
       let sortBy = 'xp';
       let soundEnabled = true;
       let audioCtx = null;
+      let lightboxIndex = 0;
 
       function loadState() {
+        const defaultById = new Map(DEFAULT_MEMBERS.map((m) => [m.id, m]));
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
           if (raw) {
             const parsed = JSON.parse(raw);
             if (Array.isArray(parsed.members) && parsed.members.length === 26) {
+              const hydratedMembers = parsed.members.map((m) => {
+                const def = defaultById.get(m.id) || {};
+                return {
+                  ...m,
+                  lineage: m.lineage || def.lineage || m.unitLabel,
+                  avatarPhoto: m.avatarPhoto || def.avatarPhoto || ''
+                };
+              });
               return {
-                members: parsed.members,
-                notices: Array.isArray(parsed.notices) ? parsed.notices : [...DEFAULT_NOTICES],
+                members: hydratedMembers,
+                notices: Array.isArray(parsed.notices) ? parsed.notices : structuredClone(DEFAULT_NOTICES),
+                festivals: Array.isArray(parsed.festivals) && parsed.festivals.length > 0 ? parsed.festivals : structuredClone(DEFAULT_FESTIVALS),
                 activityLog: Array.isArray(parsed.activityLog) ? parsed.activityLog : []
               };
             }
@@ -929,6 +1440,7 @@
         return {
           members: structuredClone(DEFAULT_MEMBERS),
           notices: structuredClone(DEFAULT_NOTICES),
+          festivals: structuredClone(DEFAULT_FESTIVALS),
           activityLog: []
         };
       }
@@ -941,11 +1453,59 @@
         }
       }
 
+      function loadLoggedInId() {
+        try {
+          const id = localStorage.getItem(AUTH_STORAGE_KEY);
+          if (id && state.members.some((m) => m.id === id)) return id;
+        } catch {}
+        return null;
+      }
+
+      function saveLoggedInId(id) {
+        loggedInMemberId = id;
+        try {
+          if (id) localStorage.setItem(AUTH_STORAGE_KEY, id);
+          else localStorage.removeItem(AUTH_STORAGE_KEY);
+        } catch {}
+      }
+
+      function loadDockCollapsed() {
+        try {
+          return localStorage.getItem(DOCK_COLLAPSED_KEY) === 'true';
+        } catch {
+          return false;
+        }
+      }
+
+      function saveDockCollapsed(val) {
+        dockCollapsed = Boolean(val);
+        try {
+          localStorage.setItem(DOCK_COLLAPSED_KEY, String(dockCollapsed));
+        } catch {}
+      }
+
+      function getLoggedInMember() {
+        if (!loggedInMemberId) return null;
+        return state.members.find((m) => m.id === loggedInMemberId) || null;
+      }
+
+      function isLoggedInAdmin() {
+        const me = getLoggedInMember();
+        return Boolean(me && Array.isArray(me.roles) && me.roles.includes('Admin'));
+      }
+
       function computeLevel(xp) {
         if (xp >= 500) return 4;
         if (xp >= 250) return 3;
         if (xp >= 100) return 2;
         return 1;
+      }
+
+      function levelTitle(lvl) {
+        if (lvl >= 4) return 'Grand Legend';
+        if (lvl === 3) return 'Hero';
+        if (lvl === 2) return 'Rising Star';
+        return 'Spark';
       }
 
       function levelProgress(xp) {
@@ -1096,6 +1656,501 @@
         return digits;
       }
 
+      function formatEventDate(isoDate) {
+        const parsed = new Date(isoDate + 'T00:00:00');
+        if (Number.isNaN(parsed.getTime())) return isoDate;
+        return parsed.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+      }
+
+      function getSortedFestivals() {
+        return [...state.festivals].sort((a, b) => a.date.localeCompare(b.date));
+      }
+
+      function getNextUpcomingFestival() {
+        const sorted = getSortedFestivals();
+        if (sorted.length === 0) return null;
+        const today = new Date().toISOString().slice(0, 10);
+        return sorted.find((f) => f.date >= today) || sorted[0];
+      }
+
+      // Lightbox Viewer Modal
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxFallback = document.getElementById('lightbox-fallback');
+
+      function openLightbox(index) {
+        lightboxIndex = (index + MEMORY_PHOTOS.length) % MEMORY_PHOTOS.length;
+        const photo = MEMORY_PHOTOS[lightboxIndex];
+
+        lightboxImg.classList.remove('hidden');
+        lightboxFallback.classList.add('hidden');
+        delete lightboxImg.dataset.triedImagesDir;
+        lightboxImg.dataset.filename = photo.file;
+        lightboxImg.src = './' + photo.file;
+        lightboxImg.alt = photo.caption;
+
+        document.getElementById('lightbox-counter').textContent = `${lightboxIndex + 1} / ${MEMORY_PHOTOS.length} · ${photo.tag}`;
+        document.getElementById('lightbox-caption').textContent = photo.caption;
+        document.getElementById('lightbox-fallback-title').textContent = photo.caption;
+        document.getElementById('lightbox-fallback-file').textContent = `Photo: ${photo.file}`;
+
+        lightboxModal.classList.remove('hidden');
+      }
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+      }
+
+      document.getElementById('lightbox-close-btn').addEventListener('click', closeLightbox);
+      document.getElementById('lightbox-prev-btn').addEventListener('click', () => openLightbox(lightboxIndex - 1));
+      document.getElementById('lightbox-next-btn').addEventListener('click', () => openLightbox(lightboxIndex + 1));
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (lightboxModal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') openLightbox(lightboxIndex - 1);
+        if (e.key === 'ArrowRight') openLightbox(lightboxIndex + 1);
+      });
+
+      document.getElementById('hero-main-photo').addEventListener('click', () => openLightbox(0));
+      document.getElementById('hero-selfie-photo').addEventListener('click', () => openLightbox(1));
+
+      // Render Sweet Family Memories Gallery
+      function renderMemoriesGallery() {
+        const grid = document.getElementById('memories-grid');
+        grid.textContent = '';
+
+        MEMORY_PHOTOS.forEach((photo, idx) => {
+          const card = document.createElement('article');
+          card.className = 'group bg-white rounded-3xl shadow-card soft-ring hover:shadow-cardHover hover:-translate-y-1 transition-all overflow-hidden cursor-pointer flex flex-col';
+          card.setAttribute('tabindex', '0');
+          card.setAttribute('role', 'button');
+          card.setAttribute('aria-label', `View photo ${photo.caption}`);
+          card.addEventListener('click', () => openLightbox(idx));
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openLightbox(idx);
+            }
+          });
+
+          const imgBox = document.createElement('div');
+          imgBox.className = 'gallery-photo-box w-full';
+
+          const img = document.createElement('img');
+          img.src = './' + photo.file;
+          img.dataset.filename = photo.file;
+          img.alt = photo.caption;
+          img.loading = 'lazy';
+          img.className = 'w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300';
+          img.onerror = function () { window.__sfFallbackImg(img, 'card-fallback'); };
+
+          const fallback = document.createElement('div');
+          fallback.className = 'hidden w-full h-full p-6 flex flex-col items-center justify-center text-center';
+          const cam = document.createElement('span');
+          cam.className = 'w-12 h-12 rounded-2xl bg-white shadow-card flex items-center justify-center text-xl mb-2.5';
+          cam.textContent = '📸';
+          const cap = document.createElement('p');
+          cap.className = 'font-serif text-sm font-bold text-ink';
+          cap.style.margin = '0';
+          cap.textContent = photo.caption;
+          const fileHint = document.createElement('p');
+          fileHint.className = 'text-[11px] text-amber-700 font-semibold mt-1';
+          fileHint.style.margin = '4px 0 0';
+          fileHint.textContent = photo.file;
+          fallback.append(cam, cap, fileHint);
+
+          imgBox.append(img, fallback);
+
+          const meta = document.createElement('div');
+          meta.className = 'p-4 sm:p-5 flex items-center justify-between gap-3';
+
+          const textCol = document.createElement('div');
+          textCol.className = 'min-w-0';
+          const tag = document.createElement('p');
+          tag.className = 'text-[10px] font-bold uppercase tracking-wider text-amber-600';
+          tag.style.margin = '0';
+          tag.textContent = photo.tag;
+
+          const title = document.createElement('h3');
+          title.className = 'font-serif text-base sm:text-lg font-bold text-ink truncate';
+          title.style.margin = '2px 0 0';
+          title.textContent = photo.caption;
+
+          textCol.append(tag, title);
+
+          const zoomChip = document.createElement('span');
+          zoomChip.className = 'w-8 h-8 rounded-full bg-amber-50 text-amber-700 font-bold text-xs flex items-center justify-center shrink-0 group-hover:bg-amber-500 group-hover:text-white transition-colors';
+          zoomChip.textContent = '↗';
+
+          meta.append(textCol, zoomChip);
+          card.append(imgBox, meta);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderNavbarAuth() {
+        const me = getLoggedInMember();
+        const label = document.getElementById('nav-login-label');
+        const btn = document.getElementById('nav-login-btn');
+        if (me) {
+          label.textContent = me.name.split(' ')[0];
+          btn.title = `Logged in as ${me.name} — Click to switch member or view dock`;
+        } else {
+          label.textContent = 'Family Login';
+          btn.title = 'Sign in with Family Code';
+        }
+      }
+
+      // Floating Bottom-Right Profile Dock
+      function renderFloatingDock() {
+        const dock = document.getElementById('floating-dock');
+        dock.textContent = '';
+
+        const me = getLoggedInMember();
+        if (!me) {
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.id = 'dock-login-trigger';
+          pill.className = 'inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-white text-ink shadow-editorial soft-ring text-xs sm:text-sm font-bold hover:bg-amber-50 active:scale-95 transition-all';
+          const dot = document.createElement('span');
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-amber-500';
+          dot.style.width = '10px';
+          dot.style.height = '10px';
+          dot.style.background = '#F59E0B';
+          const txt = document.createElement('span');
+          txt.textContent = 'Family Code Login';
+          pill.append(dot, txt);
+          pill.addEventListener('click', () => openLoginModal());
+          dock.appendChild(pill);
+          return;
+        }
+
+        const lvl = computeLevel(me.xp);
+        const lvlName = levelTitle(lvl);
+        const prog = levelProgress(me.xp);
+        const nextFest = getNextUpcomingFestival();
+
+        if (dockCollapsed) {
+          const collapsedBar = document.createElement('div');
+          collapsedBar.className = 'bg-white rounded-full shadow-editorial soft-ring p-1.5 pr-3 flex items-center gap-2.5';
+
+          const openBtn = document.createElement('button');
+          openBtn.type = 'button';
+          openBtn.id = 'dock-expand-btn';
+          openBtn.className = 'flex items-center gap-2.5 text-left';
+          openBtn.setAttribute('aria-label', 'Expand floating profile widget');
+
+          const av = createAvatarBox(me, 'w-9 h-9 rounded-full text-xs');
+
+          const info = document.createElement('span');
+          info.className = 'leading-tight';
+          const nLine = document.createElement('span');
+          nLine.className = 'block text-xs font-bold text-ink';
+          nLine.textContent = me.name;
+          const xLine = document.createElement('span');
+          xLine.className = 'block text-[11px] font-semibold text-amber-600';
+          xLine.textContent = `Lvl ${lvl} · ${me.xp} XP`;
+          info.append(nLine, xLine);
+
+          const chev = document.createElement('span');
+          chev.className = 'w-6 h-6 rounded-full bg-amber-50 text-amber-700 flex items-center justify-center text-xs font-bold';
+          chev.textContent = '▲';
+
+          openBtn.append(av, info, chev);
+          openBtn.addEventListener('click', () => {
+            saveDockCollapsed(false);
+            renderFloatingDock();
+          });
+
+          collapsedBar.appendChild(openBtn);
+          dock.appendChild(collapsedBar);
+          return;
+        }
+
+        // Expanded Floating Profile Widget Card
+        const card = document.createElement('div');
+        card.id = 'floating-dock-card';
+        card.className = 'bg-white rounded-3xl shadow-editorial soft-ring overflow-hidden';
+        card.style.width = 'min(340px, calc(100vw - 2rem))';
+        card.style.maxHeight = 'calc(100vh - 6rem)';
+        card.style.overflowY = 'auto';
+
+        const topBar = document.createElement('div');
+        topBar.className = 'bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70 px-4 py-3.5 flex items-center justify-between gap-2.5';
+
+        const userLeft = document.createElement('div');
+        userLeft.className = 'flex items-center gap-3 min-w-0';
+
+        const avatar = createAvatarBox(me, 'w-11 h-11 rounded-2xl text-sm shadow-sm');
+
+        const nameCol = document.createElement('div');
+        nameCol.className = 'min-w-0';
+
+        const nameEl = document.createElement('p');
+        nameEl.className = 'font-serif text-base font-extrabold text-ink truncate';
+        nameEl.style.margin = '0';
+        nameEl.textContent = me.name;
+
+        const badgeEl = document.createElement('p');
+        badgeEl.className = 'text-[11px] font-bold text-amber-700 truncate';
+        badgeEl.style.margin = '2px 0 0';
+        badgeEl.textContent = me.badge;
+
+        nameCol.append(nameEl, badgeEl);
+        userLeft.append(avatar, nameCol);
+
+        const collapseBtn = document.createElement('button');
+        collapseBtn.type = 'button';
+        collapseBtn.id = 'dock-collapse-btn';
+        collapseBtn.title = 'Minimize profile widget';
+        collapseBtn.setAttribute('aria-label', 'Minimize profile widget');
+        collapseBtn.className = 'w-8 h-8 rounded-full bg-white text-ink/70 hover:text-ink font-bold text-xs flex items-center justify-center shadow-sm shrink-0';
+        collapseBtn.textContent = '▼';
+        collapseBtn.addEventListener('click', () => {
+          saveDockCollapsed(true);
+          renderFloatingDock();
+        });
+
+        topBar.append(userLeft, collapseBtn);
+
+        const body = document.createElement('div');
+        body.className = 'p-4 space-y-3.5';
+
+        const lineageBox = document.createElement('div');
+        lineageBox.className = 'px-3 py-2 rounded-xl bg-warmwhite soft-ring text-xs';
+        const linLabel = document.createElement('span');
+        linLabel.className = 'block text-[10px] font-bold uppercase tracking-wider text-ink/50';
+        linLabel.textContent = `Lineage · ${me.unit}`;
+        const linVal = document.createElement('span');
+        linVal.className = 'block font-semibold text-ink mt-0.5';
+        linVal.textContent = me.lineage;
+        lineageBox.append(linLabel, linVal);
+
+        const xpBox = document.createElement('div');
+        const xpTop = document.createElement('div');
+        xpTop.className = 'flex items-center justify-between text-xs font-bold mb-1.5';
+        const xpTxt = document.createElement('span');
+        xpTxt.className = 'text-ink';
+        xpTxt.textContent = `Lvl ${lvl} • ${lvlName} — ${me.xp} XP`;
+        const xpPct = document.createElement('span');
+        xpPct.className = 'text-emerald-700';
+        xpPct.textContent = `${prog.pct}%`;
+        xpTop.append(xpTxt, xpPct);
+
+        const barTrack = document.createElement('div');
+        barTrack.className = 'h-2 w-full rounded-full bg-warmwhite overflow-hidden';
+        const barFill = document.createElement('div');
+        barFill.className = 'h-full rounded-full bg-gradient-to-r from-amber-400 to-orange-500';
+        barFill.style.height = '100%';
+        barFill.style.width = `${prog.pct}%`;
+        barTrack.appendChild(barFill);
+        xpBox.append(xpTop, barTrack);
+
+        const festPreview = document.createElement('div');
+        festPreview.className = 'p-3 rounded-2xl bg-amber-50/90 space-y-1.5';
+
+        const festHeader = document.createElement('div');
+        festHeader.className = 'flex items-center justify-between gap-2';
+        const festTag = document.createElement('span');
+        festTag.className = 'text-[10px] font-bold uppercase tracking-wider text-amber-700';
+        festTag.textContent = 'Upcoming Festival / Event';
+        const festDate = document.createElement('span');
+        festDate.className = 'text-[10px] font-bold text-ink/65';
+        festDate.textContent = nextFest ? formatEventDate(nextFest.date) : '2027';
+        festHeader.append(festTag, festDate);
+
+        const festTitle = document.createElement('p');
+        festTitle.className = 'font-serif text-sm font-bold text-ink truncate';
+        festTitle.style.margin = '0';
+        festTitle.textContent = nextFest ? nextFest.title : 'No upcoming events';
+
+        const festBtn = document.createElement('button');
+        festBtn.type = 'button';
+        festBtn.className = 'text-[11px] font-bold text-orange-600 hover:underline';
+        festBtn.textContent = 'Open Full Notice Board →';
+        festBtn.addEventListener('click', () => {
+          if (window.location.hash.startsWith('#member=')) {
+            history.pushState(null, '', '#festivals');
+            handleRoute();
+          }
+          document.getElementById('festivals').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        festPreview.append(festHeader, festTitle, festBtn);
+
+        const actions = document.createElement('div');
+        actions.className = 'flex items-center gap-2 pt-0.5';
+
+        const fullProfileBtn = document.createElement('button');
+        fullProfileBtn.type = 'button';
+        fullProfileBtn.id = 'dock-open-profile-btn';
+        fullProfileBtn.className = 'flex-1 py-2.5 px-4 rounded-full bg-ink text-white text-xs font-bold hover:bg-ink/90 active:scale-95 transition-all';
+        fullProfileBtn.textContent = 'Open Full Profile';
+        fullProfileBtn.addEventListener('click', () => {
+          window.location.hash = `member=${me.id}`;
+        });
+
+        const switchBtn = document.createElement('button');
+        switchBtn.type = 'button';
+        switchBtn.id = 'dock-switch-btn';
+        switchBtn.className = 'py-2.5 px-3.5 rounded-full bg-warmwhite soft-ring text-ink/75 text-xs font-bold hover:bg-amber-50 transition-all';
+        switchBtn.textContent = 'Switch';
+        switchBtn.addEventListener('click', () => openLoginModal());
+
+        actions.append(fullProfileBtn, switchBtn);
+
+        body.append(lineageBox, xpBox, festPreview, actions);
+        card.append(topBar, body);
+        dock.appendChild(card);
+      }
+
+      // Login Modal & Searchable 26-Member Dropdown
+      const loginModal = document.getElementById('login-modal');
+      const loginMemberInput = document.getElementById('login-member-input');
+      const loginMemberIdInput = document.getElementById('login-member-id');
+      const loginDropdown = document.getElementById('login-member-dropdown');
+      const loginPreview = document.getElementById('login-selected-preview');
+      const loginCodeInput = document.getElementById('login-code-input');
+      const loginError = document.getElementById('login-error');
+
+      function renderLoginDropdown(query = '') {
+        loginDropdown.textContent = '';
+        const q = query.trim().toLowerCase();
+        const matches = state.members.filter((m) =>
+          !q ||
+          m.name.toLowerCase().includes(q) ||
+          m.unit.toLowerCase().includes(q) ||
+          m.lineage.toLowerCase().includes(q)
+        );
+
+        if (matches.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'px-4 py-3 text-xs text-ink/50';
+          empty.textContent = 'No family member found matching that name.';
+          loginDropdown.appendChild(empty);
+          return;
+        }
+
+        matches.forEach((m) => {
+          const item = document.createElement('button');
+          item.type = 'button';
+          item.setAttribute('role', 'option');
+          item.className = 'w-full text-left px-4 py-2.5 hover:bg-amber-50 flex items-center justify-between gap-2 transition-colors';
+
+          const left = document.createElement('div');
+          left.className = 'min-w-0';
+          const n = document.createElement('p');
+          n.className = 'font-serif text-sm font-bold text-ink truncate';
+          n.style.margin = '0';
+          n.textContent = m.name;
+          const lin = document.createElement('p');
+          lin.className = 'text-[11px] text-ink/60 truncate';
+          lin.style.margin = '1px 0 0';
+          lin.textContent = `${m.lineage} · ${m.unit}`;
+          left.append(n, lin);
+
+          const tag = document.createElement('span');
+          tag.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-warmwhite soft-ring text-ink/70 shrink-0';
+          tag.textContent = m.roles.includes('Admin') ? 'Admin' : `Lvl ${computeLevel(m.xp)}`;
+
+          item.append(left, tag);
+          item.addEventListener('click', () => selectLoginMember(m));
+          loginDropdown.appendChild(item);
+        });
+      }
+
+      function selectLoginMember(member) {
+        loginMemberInput.value = member.name;
+        loginMemberIdInput.value = member.id;
+        loginDropdown.classList.add('hidden');
+        document.getElementById('login-selected-name').textContent = member.name;
+        document.getElementById('login-selected-meta').textContent = `${member.lineage} · ${member.unit}`;
+        loginPreview.classList.remove('hidden');
+        loginError.classList.add('hidden');
+      }
+
+      function openLoginModal() {
+        loginError.classList.add('hidden');
+        const current = getLoggedInMember();
+        if (current) {
+          selectLoginMember(current);
+        } else {
+          loginMemberInput.value = '';
+          loginMemberIdInput.value = '';
+          loginPreview.classList.add('hidden');
+        }
+        loginCodeInput.value = '';
+        renderLoginDropdown('');
+        loginModal.classList.remove('hidden');
+        setTimeout(() => loginMemberInput.focus(), 60);
+      }
+
+      function closeLoginModal() {
+        loginModal.classList.add('hidden');
+        loginDropdown.classList.add('hidden');
+      }
+
+      loginMemberInput.addEventListener('focus', () => {
+        renderLoginDropdown(loginMemberInput.value);
+        loginDropdown.classList.remove('hidden');
+      });
+
+      loginMemberInput.addEventListener('input', () => {
+        loginMemberIdInput.value = '';
+        loginPreview.classList.add('hidden');
+        renderLoginDropdown(loginMemberInput.value);
+        loginDropdown.classList.remove('hidden');
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!loginModal.classList.contains('hidden')) {
+          const insideSelector = e.target === loginMemberInput || loginDropdown.contains(e.target);
+          if (!insideSelector) loginDropdown.classList.add('hidden');
+        }
+      });
+
+      document.getElementById('login-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        loginError.classList.add('hidden');
+
+        let chosenId = loginMemberIdInput.value.trim();
+        if (!chosenId) {
+          const typed = loginMemberInput.value.trim().toLowerCase();
+          const exact = state.members.find((m) => m.name.toLowerCase() === typed);
+          if (exact) chosenId = exact.id;
+        }
+
+        const member = state.members.find((m) => m.id === chosenId);
+        if (!member) {
+          loginError.textContent = 'Please select your name from the 26-member Sharma Parivaar list.';
+          loginError.classList.remove('hidden');
+          return;
+        }
+
+        const enteredCode = loginCodeInput.value.trim().toUpperCase();
+        if (enteredCode !== FAMILY_CODE.toUpperCase()) {
+          loginError.textContent = 'Incorrect Family Code. Please ask an Admin or enter SWEET2027.';
+          loginError.classList.remove('hidden');
+          return;
+        }
+
+        saveLoggedInId(member.id);
+        saveDockCollapsed(false);
+        closeLoginModal();
+        playChime();
+        launchConfetti(45);
+        showToast(`Welcome back, ${member.name}!`);
+        renderAll();
+      });
+
+      document.getElementById('close-login-modal-btn').addEventListener('click', closeLoginModal);
+      document.getElementById('login-guest-btn').addEventListener('click', closeLoginModal);
+      document.getElementById('nav-login-btn').addEventListener('click', openLoginModal);
+
+      // Stats
       function renderStats() {
         const totalMembers = state.members.length;
         const totalXp = state.members.reduce((sum, m) => sum + m.xp, 0);
@@ -1148,6 +2203,7 @@
         return (
           member.name.toLowerCase().includes(q) ||
           member.badge.toLowerCase().includes(q) ||
+          member.lineage.toLowerCase().includes(q) ||
           member.unitLabel.toLowerCase().includes(q) ||
           member.phone.toLowerCase().includes(q) ||
           member.roles.join(' ').toLowerCase().includes(q)
@@ -1208,9 +2264,7 @@
           avatarRow.className = '-mt-7 mb-3 flex items-end justify-between';
           avatarRow.style.marginTop = '-28px';
 
-          const avatar = document.createElement('div');
-          avatar.className = 'w-14 h-14 rounded-2xl bg-ink text-white font-serif font-bold text-lg flex items-center justify-center shadow-md ring-4 ring-white';
-          avatar.textContent = getInitials(m.name);
+          const avatar = createAvatarBox(m, 'w-14 h-14 rounded-2xl text-lg shadow-md ring-4 ring-white');
 
           const lvlTag = document.createElement('span');
           lvlTag.className = 'px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold';
@@ -1223,8 +2277,13 @@
           nameEl.style.margin = '0';
           nameEl.textContent = m.name;
 
+          const lineageEl = document.createElement('p');
+          lineageEl.className = 'text-xs font-semibold text-ink/60 mt-1';
+          lineageEl.style.margin = '4px 0 0';
+          lineageEl.textContent = m.lineage;
+
           const badgeRow = document.createElement('div');
-          badgeRow.className = 'mt-1.5 flex flex-wrap items-center gap-1.5';
+          badgeRow.className = 'mt-2 flex flex-wrap items-center gap-1.5';
           badgeRow.style.marginTop = '8px';
 
           const rpgBadge = document.createElement('span');
@@ -1279,7 +2338,7 @@
             openMember();
           });
 
-          body.append(avatarRow, nameEl, badgeRow, xpWrap, plusBtn);
+          body.append(avatarRow, nameEl, lineageEl, badgeRow, xpWrap, plusBtn);
           card.append(banner, body);
           grid.appendChild(card);
         });
@@ -1308,10 +2367,8 @@
           rankPill.className = `inline-block px-3.5 py-1 rounded-full text-xs font-extrabold mb-4 ${ringClass}`;
           rankPill.textContent = `#${rank} ${rank === 1 ? 'Legend' : 'Podium'}`;
 
-          const av = document.createElement('div');
-          av.className = 'w-16 h-16 mx-auto rounded-2xl bg-ink text-white font-serif font-bold text-xl flex items-center justify-center shadow-md mb-3';
+          const av = createAvatarBox(member, 'w-16 h-16 mx-auto rounded-2xl text-xl shadow-md mb-3');
           av.style.margin = '12px auto';
-          av.textContent = getInitials(member.name);
 
           const name = document.createElement('h3');
           name.className = 'font-serif text-xl font-bold text-ink';
@@ -1357,7 +2414,7 @@
 
           const tdUnit = document.createElement('td');
           tdUnit.className = 'py-3.5 px-5 text-xs font-semibold text-ink/70';
-          tdUnit.textContent = m.unit;
+          tdUnit.textContent = `${m.unit} · ${m.lineage}`;
 
           const tdBadge = document.createElement('td');
           tdBadge.className = 'py-3.5 px-5';
@@ -1379,6 +2436,156 @@
         });
       }
 
+      // Dedicated Festivals & Events Notice Board
+      const festivalForm = document.getElementById('festival-form');
+
+      function renderFestivals() {
+        const controls = document.getElementById('festival-admin-controls');
+        const grid = document.getElementById('festivals-grid');
+        controls.textContent = '';
+        grid.textContent = '';
+
+        const isAdmin = isLoggedInAdmin();
+        const me = getLoggedInMember();
+
+        if (isAdmin) {
+          const badge = document.createElement('span');
+          badge.className = 'px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold';
+          badge.textContent = `Admin Active: ${me.name}`;
+
+          const addBtn = document.createElement('button');
+          addBtn.type = 'button';
+          addBtn.id = 'toggle-festival-form-btn';
+          addBtn.className = 'px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold shadow-sm hover:brightness-105 transition-all';
+          addBtn.textContent = '+ Add Festival / Event';
+          addBtn.addEventListener('click', () => {
+            festivalForm.classList.toggle('hidden');
+          });
+
+          controls.append(badge, addBtn);
+        } else {
+          festivalForm.classList.add('hidden');
+          const infoBtn = document.createElement('button');
+          infoBtn.type = 'button';
+          infoBtn.className = 'px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink/75 hover:bg-amber-50 transition-all';
+          infoBtn.textContent = me
+            ? `Logged in as ${me.name} (Admin login needed to edit)`
+            : 'Admin Login to Add/Delete Events';
+          infoBtn.addEventListener('click', openLoginModal);
+          controls.appendChild(infoBtn);
+        }
+
+        const list = getSortedFestivals();
+        const nextFest = getNextUpcomingFestival();
+
+        if (list.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'sm:col-span-2 lg:col-span-3 text-center py-12 bg-white rounded-3xl shadow-card soft-ring';
+          empty.textContent = 'No festivals or events listed yet.';
+          grid.appendChild(empty);
+          return;
+        }
+
+        list.forEach((f) => {
+          const isNext = nextFest && nextFest.id === f.id;
+          const card = document.createElement('article');
+          card.className = isNext
+            ? 'bg-white rounded-3xl p-6 shadow-editorial soft-ring flex flex-col justify-between gap-4 ring-2 ring-amber-400/70'
+            : 'bg-white rounded-3xl p-6 shadow-card soft-ring flex flex-col justify-between gap-4';
+
+          const top = document.createElement('div');
+          const metaRow = document.createElement('div');
+          metaRow.className = 'flex items-center justify-between gap-2 mb-3';
+
+          const catPill = document.createElement('span');
+          catPill.className = isNext
+            ? 'px-3 py-1 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-[11px] font-bold'
+            : 'px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-[11px] font-bold';
+          catPill.textContent = isNext ? `Next · ${f.category}` : f.category;
+
+          const rightMeta = document.createElement('div');
+          rightMeta.className = 'flex items-center gap-2';
+
+          const dateBadge = document.createElement('span');
+          dateBadge.className = 'text-xs font-bold text-ink/60';
+          dateBadge.textContent = formatEventDate(f.date);
+          rightMeta.appendChild(dateBadge);
+
+          if (isAdmin) {
+            const delBtn = document.createElement('button');
+            delBtn.type = 'button';
+            delBtn.title = `Delete ${f.title}`;
+            delBtn.setAttribute('aria-label', `Delete ${f.title}`);
+            delBtn.className = 'w-7 h-7 rounded-full bg-warmwhite soft-ring text-ink/50 hover:text-orange-600 text-xs font-bold flex items-center justify-center';
+            delBtn.textContent = '×';
+            delBtn.addEventListener('click', () => {
+              state.festivals = state.festivals.filter((item) => item.id !== f.id);
+              saveState();
+              renderFestivals();
+              renderFloatingDock();
+              showToast(`Removed event: ${f.title}`);
+            });
+            rightMeta.appendChild(delBtn);
+          }
+
+          metaRow.append(catPill, rightMeta);
+
+          const title = document.createElement('h3');
+          title.className = 'font-serif text-xl font-bold text-ink';
+          title.style.margin = '0';
+          title.textContent = f.title;
+
+          const desc = document.createElement('p');
+          desc.className = 'text-xs sm:text-sm text-ink/70 mt-2 leading-relaxed';
+          desc.style.margin = '8px 0 0';
+          desc.textContent = f.description;
+
+          top.append(metaRow, title, desc);
+
+          const footer = document.createElement('div');
+          footer.className = 'pt-3 border-t border-black/[0.04] flex items-center justify-between text-[11px] font-semibold text-ink/55';
+          footer.textContent = `Added by ${f.author}`;
+
+          card.append(top, footer);
+          grid.appendChild(card);
+        });
+      }
+
+      document.getElementById('cancel-festival-btn').addEventListener('click', () => {
+        festivalForm.classList.add('hidden');
+      });
+
+      festivalForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!isLoggedInAdmin()) {
+          showToast('Only Admins (Sonu Chacha, Aniket Bhaiya, Anjani Sharma) can add festival events.');
+          return;
+        }
+        const me = getLoggedInMember();
+        const title = document.getElementById('festival-title').value.trim();
+        const date = document.getElementById('festival-date').value;
+        const category = document.getElementById('festival-category').value;
+        const description = document.getElementById('festival-desc').value.trim();
+        if (!title || !date || !description) return;
+
+        state.festivals.push({
+          id: 'fest-' + Date.now(),
+          title,
+          date,
+          category,
+          author: me.name,
+          description
+        });
+        saveState();
+        festivalForm.reset();
+        festivalForm.classList.add('hidden');
+        renderFestivals();
+        renderFloatingDock();
+        playChime();
+        showToast(`Added "${title}" to 2027 Festivals!`);
+      });
+
+      // Dedicated Full-Screen Profile View (#member=id)
       function renderProfileView(memberId) {
         const member = state.members.find((m) => m.id === memberId);
         const portalView = document.getElementById('portal-view');
@@ -1395,9 +2602,14 @@
         profileView.classList.remove('hidden');
         window.scrollTo({ top: 0, behavior: 'instant' });
 
+        const me = getLoggedInMember();
+        const isMe = me && me.id === member.id;
         const lvl = computeLevel(member.xp);
         const prog = levelProgress(member.xp);
         const memberLogs = state.activityLog.filter((l) => l.memberId === member.id).slice(0, 8);
+
+        const switchBtn = document.getElementById('profile-switch-logout-btn');
+        switchBtn.textContent = me ? 'Switch Member / Logout' : 'Family Code Login';
 
         container.textContent = '';
 
@@ -1409,11 +2621,11 @@
 
         const unitTag = document.createElement('span');
         unitTag.className = 'px-3.5 py-1.5 rounded-full bg-white text-xs font-bold text-ink shadow-sm';
-        unitTag.textContent = member.unitLabel;
+        unitTag.textContent = member.unitLabel + (isMe ? ' · Logged-in Profile' : '');
 
         const lvlPill = document.createElement('span');
         lvlPill.className = 'px-3.5 py-1.5 rounded-full bg-emerald-500 text-white text-xs font-extrabold shadow-sm';
-        lvlPill.textContent = `RPG Level ${lvl} · ${member.xp} XP`;
+        lvlPill.textContent = `RPG Level ${lvl} • ${levelTitle(lvl)} · ${member.xp} XP`;
 
         topMeta.append(unitTag, lvlPill);
 
@@ -1421,15 +2633,18 @@
         identityRow.className = 'mt-6 flex flex-col sm:flex-row sm:items-center gap-5';
         identityRow.style.marginTop = '24px';
 
-        const bigAvatar = document.createElement('div');
-        bigAvatar.className = 'w-20 h-20 rounded-3xl bg-ink text-white font-serif font-extrabold text-2xl flex items-center justify-center shadow-editorial ring-4 ring-white shrink-0';
-        bigAvatar.textContent = getInitials(member.name);
+        const bigAvatar = createAvatarBox(member, 'w-20 h-20 rounded-3xl text-2xl shadow-editorial ring-4 ring-white');
 
         const titleWrap = document.createElement('div');
         const h1 = document.createElement('h1');
         h1.className = 'font-serif text-3xl sm:text-4xl font-extrabold text-ink';
         h1.style.margin = '0';
         h1.textContent = member.name;
+
+        const lineageP = document.createElement('p');
+        lineageP.className = 'text-sm font-bold text-ink/75 mt-1';
+        lineageP.style.margin = '4px 0 0';
+        lineageP.textContent = member.lineage;
 
         const badgeLine = document.createElement('div');
         badgeLine.className = 'mt-2 flex flex-wrap items-center gap-2';
@@ -1453,12 +2668,59 @@
           badgeLine.appendChild(dobPill);
         }
 
-        titleWrap.append(h1, badgeLine);
+        titleWrap.append(h1, lineageP, badgeLine);
         identityRow.append(bigAvatar, titleWrap);
         banner.append(topMeta, identityRow);
 
         const content = document.createElement('div');
         content.className = 'p-6 sm:p-10 space-y-8';
+
+        // Anjani Sharma Profile Photo Strip / Moments Gallery
+        let momentsSection = null;
+        if (member.id === 'anjani-sharma') {
+          momentsSection = document.createElement('div');
+          momentsSection.className = 'space-y-3';
+          const mHeading = document.createElement('h2');
+          mHeading.className = 'font-serif text-lg font-bold text-ink';
+          mHeading.style.margin = '0';
+          mHeading.textContent = 'Profile Photo Strip & Moments';
+
+          const mGrid = document.createElement('div');
+          mGrid.className = 'grid grid-cols-2 sm:grid-cols-4 gap-3';
+
+          ANJANI_MOMENTS.forEach((item) => {
+            const tile = document.createElement('button');
+            tile.type = 'button';
+            tile.className = 'group relative rounded-2xl overflow-hidden bg-warmwhite soft-ring text-left shadow-card hover:shadow-cardHover transition-all';
+            tile.style.aspectRatio = '4 / 3';
+            tile.addEventListener('click', () => {
+              const globalIdx = MEMORY_PHOTOS.findIndex((p) => p.file === item.file);
+              openLightbox(globalIdx >= 0 ? globalIdx : 0);
+            });
+
+            const pImg = document.createElement('img');
+            pImg.src = './' + item.file;
+            pImg.dataset.filename = item.file;
+            pImg.alt = item.caption;
+            pImg.className = 'w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300';
+            pImg.onerror = function () { window.__sfFallbackImg(pImg, 'card-fallback'); };
+
+            const pFallback = document.createElement('div');
+            pFallback.className = 'hidden w-full h-full p-3 flex flex-col items-center justify-center text-center';
+            const pText = document.createElement('span');
+            pText.className = 'font-serif text-xs font-bold text-ink';
+            pText.textContent = item.caption;
+            const pFile = document.createElement('span');
+            pFile.className = 'text-[10px] text-amber-700 mt-0.5';
+            pFile.textContent = item.file;
+            pFallback.append(pText, pFile);
+
+            tile.append(pImg, pFallback);
+            mGrid.appendChild(tile);
+          });
+
+          momentsSection.append(mHeading, mGrid);
+        }
 
         const xpSection = document.createElement('div');
         xpSection.className = 'p-5 sm:p-6 rounded-2xl bg-warmwhite soft-ring space-y-4';
@@ -1606,11 +2868,21 @@
           logSection.appendChild(ul);
         }
 
+        if (momentsSection) content.appendChild(momentsSection);
         content.append(xpSection);
         if (contactSection) content.append(contactSection);
         content.append(editForm, logSection);
         container.append(banner, content);
       }
+
+      document.getElementById('profile-switch-logout-btn').addEventListener('click', () => {
+        if (getLoggedInMember()) {
+          saveLoggedInId(null);
+          renderAll();
+          showToast('Logged out — select a member to switch');
+        }
+        openLoginModal();
+      });
 
       function handleRoute() {
         const hash = window.location.hash || '';
@@ -1791,11 +3063,25 @@
       const noticeForm = document.getElementById('notice-form');
       function openNoticeForm() {
         noticeForm.classList.remove('hidden');
+        const me = getLoggedInMember();
+        if (me && !document.getElementById('notice-author').value) {
+          document.getElementById('notice-author').value = me.name;
+        }
         document.getElementById('notice-board-section').scrollIntoView({ behavior: 'smooth', block: 'center' });
         setTimeout(() => document.getElementById('notice-title').focus(), 300);
       }
 
       document.getElementById('nav-add-notice').addEventListener('click', () => {
+        if (window.location.hash.startsWith('#member=')) {
+          history.pushState(null, '', '#fun-zone');
+          handleRoute();
+        }
+        openNoticeForm();
+      });
+
+      document.getElementById('mobile-add-notice-btn').addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
         if (window.location.hash.startsWith('#member=')) {
           history.pushState(null, '', '#fun-zone');
           handleRoute();
@@ -1852,9 +3138,18 @@
           try {
             const imported = JSON.parse(String(reader.result));
             if (Array.isArray(imported.members) && imported.members.length === 26) {
+              const defaultById = new Map(DEFAULT_MEMBERS.map((m) => [m.id, m]));
               state = {
-                members: imported.members,
+                members: imported.members.map((m) => {
+                  const def = defaultById.get(m.id) || {};
+                  return {
+                    ...m,
+                    lineage: m.lineage || def.lineage || m.unitLabel,
+                    avatarPhoto: m.avatarPhoto || def.avatarPhoto || ''
+                  };
+                }),
                 notices: Array.isArray(imported.notices) ? imported.notices : [],
+                festivals: Array.isArray(imported.festivals) ? imported.festivals : structuredClone(DEFAULT_FESTIVALS),
                 activityLog: Array.isArray(imported.activityLog) ? imported.activityLog : []
               };
               saveState();
@@ -1876,6 +3171,7 @@
         state = {
           members: structuredClone(DEFAULT_MEMBERS),
           notices: structuredClone(DEFAULT_NOTICES),
+          festivals: structuredClone(DEFAULT_FESTIVALS),
           activityLog: []
         };
         saveState();
@@ -1960,17 +3256,25 @@
       }
 
       function renderAll() {
+        renderNavbarAuth();
         renderStats();
         renderFilterPills();
         renderMembersGrid();
         renderLeaderboard();
+        renderFestivals();
         renderNotices();
+        renderMemoriesGallery();
+        renderFloatingDock();
       }
 
       renderAll();
       drawWheel();
       setupReveals();
       handleRoute();
+
+      if (!getLoggedInMember() && !window.location.hash.startsWith('#member=')) {
+        openLoginModal();
+      }
     })();
   </script>
 </body>
