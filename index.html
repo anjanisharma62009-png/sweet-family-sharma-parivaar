@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sweet Family — Sharma Parivaar | Mohammadabad, Ghazipur</title>
-  <meta name="description" content="Sweet Family — Sharma Parivaar (6 Brothers, 26 Members, Mohammadabad, Ghazipur, UP, India). Editorial family portal, Family Code Login, RPG profiles, Festivals & Events, and Family Memories." />
+  <meta name="description" content="Sweet Family — Sharma Parivaar (6 Brothers, 26 Members, Mohammadabad, Ghazipur, UP, India). Grouped family units, distinct family badges & colors, Family Code Login, and Memories." />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F59E0B'/%3E%3Cstop offset='100%25' stop-color='%23F97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-weight='bold' font-size='32'%3ES%3C/text%3E%3C/svg%3E" />
 
@@ -45,15 +45,15 @@
   <style>
     :root { color-scheme: light; }
     *, *::before, *::after { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
+      max-width: 100%;
       background-color: #FAF9F6;
       color: #111827;
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-    .hidden { display: none !important; }
     .sr-only {
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
       overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
@@ -89,6 +89,8 @@
     .h-16 { height: 4rem; }
     .h-20 { height: 5rem; }
     .h-full { height: 100%; }
+    .max-h-56 { max-height: 14rem; }
+    .min-w-0 { min-width: 0; }
     .font-serif { font-family: 'Playfair Display', Georgia, serif; }
     .bg-warmwhite { background-color: #FAF9F6; }
     .bg-white { background-color: #FFFFFF; }
@@ -129,6 +131,7 @@
     .rounded-tl-2xl { border-top-left-radius: 1rem; }
     .shadow-editorial { box-shadow: 0 20px 50px -15px rgba(17, 24, 39, 0.08); }
     .shadow-card { box-shadow: 0 10px 30px -10px rgba(17, 24, 39, 0.06); }
+    .block { display: block; }
     .flex { display: flex; }
     .inline-flex { display: inline-flex; }
     .grid { display: grid; }
@@ -202,8 +205,10 @@
     .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
     .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hidden { display: none; }
     @media (min-width: 640px) {
       .sm\:inline { display: inline; }
+      .sm\:inline-flex { display: inline-flex; }
       .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .sm\:p-8 { padding: 2rem; }
@@ -238,7 +243,6 @@
     a { color: inherit; text-decoration: none; }
     button { cursor: pointer; border: 0; font-family: inherit; }
     input, textarea, select { font-family: inherit; border: 0; }
-    .hero-arch { border-radius: 2.5rem 2.5rem 2.5rem 7rem; }
     .soft-ring { box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.06); }
     .amber-ring { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.16), 0 24px 48px -12px rgba(245, 158, 11, 0.22); }
     .reveal {
@@ -280,6 +284,10 @@
       align-items: center;
       justify-content: center;
       padding: 1rem;
+    }
+    .hidden.flex, .hidden.inline-flex, .hidden.block,
+    .modal-backdrop.hidden, .lightbox-backdrop.hidden {
+      display: none;
     }
     .dock-shell {
       position: fixed;
@@ -353,24 +361,24 @@
 
   <!-- Sticky Editorial Navbar -->
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-black/[0.04]" style="background-color:rgba(255,255,255,0.92);z-index:40;">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2" aria-label="Primary Navigation">
+    <nav class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2" aria-label="Primary Navigation">
       <!-- Logo Mark -->
-      <a href="#home" id="nav-logo" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
-        <span class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <a href="#home" id="nav-logo" class="flex items-center gap-2 sm:gap-3 group focus:outline-none min-w-0">
+        <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform shrink-0">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z" />
           </svg>
         </span>
-        <div class="leading-tight">
-          <span class="font-serif text-base sm:text-xl font-bold tracking-tight text-ink block">Sweet Family</span>
-          <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-widest text-amber-600 block" style="letter-spacing:0.08em;display:block;">Sharma Parivaar</span>
+        <div class="leading-tight min-w-0">
+          <span class="font-serif text-sm sm:text-xl font-bold tracking-tight text-ink block truncate">Sweet Family</span>
+          <span class="text-[9px] sm:text-[11px] font-semibold uppercase tracking-widest text-amber-600 block truncate" style="letter-spacing:0.06em;display:block;">Sharma Parivaar</span>
         </div>
       </a>
 
       <!-- Centered Desktop Links -->
       <div class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold text-ink/75">
         <a href="#home" class="nav-link hover:text-amber-600 transition-colors">Home</a>
-        <a href="#units" class="nav-link hover:text-amber-600 transition-colors">Family Units</a>
+        <a href="#units" class="nav-link hover:text-amber-600 transition-colors">Family Groups</a>
         <a href="#leaderboard" class="nav-link hover:text-amber-600 transition-colors">Leaderboard</a>
         <a href="#festivals" class="nav-link hover:text-amber-600 transition-colors">Festivals</a>
         <a href="#fun-zone" class="nav-link hover:text-amber-600 transition-colors">Fun Zone</a>
@@ -378,9 +386,9 @@
       </div>
 
       <!-- Right Actions -->
-      <div class="flex items-center gap-2">
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <button id="sound-toggle" type="button" aria-pressed="true" title="Toggle Sound FX"
-          class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink/80 hover:text-amber-600 hover:bg-amber-50 transition-colors">
+          class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink/80 hover:text-amber-600 hover:bg-amber-50 transition-colors">
           <span id="sound-icon-on" class="inline-flex">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -398,8 +406,8 @@
         </button>
 
         <button id="nav-login-btn" type="button"
-          class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 sm:py-2.5 rounded-full bg-ink text-white text-xs font-bold shadow-sm hover:bg-ink/90 active:scale-95 transition-all">
-          <span id="nav-login-label">Family Login</span>
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-full bg-ink text-white text-xs font-bold shadow-sm hover:bg-ink/90 active:scale-95 transition-all">
+          <span id="nav-login-label">Login</span>
         </button>
 
         <button id="nav-add-notice" type="button"
@@ -409,8 +417,8 @@
 
         <!-- Mobile Menu Button -->
         <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false"
-          class="md:hidden w-9 h-9 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          class="md:hidden w-8 h-8 rounded-full bg-warmwhite soft-ring flex items-center justify-center text-ink">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
             <line x1="4" y1="12" x2="20" y2="12"></line>
             <line x1="4" y1="17" x2="20" y2="17"></line>
@@ -422,7 +430,7 @@
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-black/[0.04] px-4 py-4 space-y-2">
       <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Home</a>
-      <a href="#units" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Family Units</a>
+      <a href="#units" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Family Groups</a>
       <a href="#leaderboard" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Leaderboard</a>
       <a href="#festivals" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Festivals &amp; Events</a>
       <a href="#fun-zone" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-amber-50">Fun Zone</a>
@@ -438,8 +446,8 @@
   <main id="portal-view">
     <!-- 1. Editorial Split Hero Section with Real Family Photo Collage + Ambient Texture -->
     <section id="home" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
-      <!-- Subtle Throwback Ambient Photo Texture (opacity 0.06 with warm white fade) -->
-      <img src="./1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
+      <!-- Subtle Throwback Ambient Photo Texture -->
+      <img src="./images/1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
         class="ambient-photo opacity-[0.06] object-cover object-top"
         onerror="window.__sfFallbackImg(this, 'ambient')" />
       <div class="ambient-fade" aria-hidden="true"></div>
@@ -459,13 +467,13 @@
             </h1>
 
             <p class="text-base sm:text-lg text-ink/70 leading-relaxed max-w-xl" style="color:rgba(17,24,39,0.75);line-height:1.65;">
-              One roof, six brothers, and twenty-six vibrant hearts rooted in Mohammadabad, Ghazipur. Sign in with your Family Code to track your XP, view your exact lineage, and relive our favourite memories together.
+              One roof, six brothers, and twenty-six vibrant hearts rooted in Mohammadabad, Ghazipur. Explore each brother's color-coded family group, sign in with your Family Code, and celebrate every 2027 milestone.
             </p>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-1">
               <a href="#units"
                 class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-ink text-white text-sm font-bold shadow-editorial hover:bg-ink/90 hover:-translate-y-0.5 active:scale-95 transition-all">
-                <span>Explore Family</span>
+                <span>Explore Family Groups</span>
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
@@ -491,7 +499,7 @@
               </span>
               <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink">
                 <span class="w-2 h-2 rounded-full bg-orange-500" style="width:8px;height:8px;background:#F97316;"></span>
-                <span>6 Units</span>
+                <span>6 Color-Coded Groups</span>
               </span>
               <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-emerald-700">
                 <span class="w-2 h-2 rounded-full bg-emerald-500" style="width:8px;height:8px;background:#10B981;"></span>
@@ -500,18 +508,16 @@
             </div>
           </div>
 
-          <!-- Right Organic Masked Collage Frame (Real Family Photos + Warm Amber Ring + Parallax Hover) -->
+          <!-- Right Organic Masked Collage Frame (1000329197.jpg + 1000329186.jpg) -->
           <div class="lg:col-span-6 reveal is-visible">
             <div class="relative mx-auto max-w-lg lg:max-w-none hero-collage-wrap">
-              <!-- Primary Main Photo Frame (1000329197.jpg) -->
               <div class="hero-primary-frame amber-ring bg-white p-2.5 sm:p-3">
                 <div class="relative w-full h-full rounded-[2rem] rounded-bl-[5.5rem] overflow-hidden bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70">
-                  <img id="hero-main-photo" src="./1000329197.jpg" data-filename="1000329197.jpg"
+                  <img id="hero-main-photo" src="./images/1000329197.jpg" data-filename="1000329197.jpg"
                     alt="Sweet Family — Sharma Parivaar Full Family Group Photo"
                     class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500 cursor-pointer"
                     onerror="window.__sfFallbackImg(this, 'hero-main')" />
 
-                  <!-- Clean Editorial Fallback if 1000329197.jpg is not uploaded yet -->
                   <div id="hero-main-fallback" class="hidden w-full h-full p-6 sm:p-8 flex flex-col justify-between">
                     <div class="flex items-center justify-between">
                       <div>
@@ -520,38 +526,23 @@
                       </div>
                       <span class="w-12 h-12 rounded-2xl bg-white shadow-card flex items-center justify-center text-2xl" aria-hidden="true">🏡</span>
                     </div>
-                    <div class="bg-white/95 rounded-2xl p-4 shadow-card soft-ring space-y-3">
-                      <div class="flex items-center justify-between">
-                        <div class="flex items-center gap-3">
-                          <span class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-white font-serif font-bold flex items-center justify-center">दा</span>
-                          <div>
-                            <p class="font-serif font-bold text-ink text-sm" style="margin:0;">दादा जी · Root Elder</p>
-                            <p class="text-xs text-ink/60" style="margin:0;">6 Brothers ke Pitaji</p>
-                          </div>
-                        </div>
-                        <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">500 XP</span>
-                      </div>
-                      <p class="text-[11px] text-ink/60" style="margin:0;">Sweet Family Together · 1000329197.jpg</p>
-                    </div>
                   </div>
 
-                  <!-- Caption Pill on Primary Frame -->
                   <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 shadow-card text-[11px] font-bold text-ink">
                     Sharma Parivaar · 26 Strong
                   </div>
                 </div>
               </div>
 
-              <!-- Secondary Overlapping Photo (1000329186.jpg - Family Selfie with Sonu Chacha) -->
+              <!-- Secondary Overlapping Photo (1000329186.jpg) -->
               <div class="hero-secondary-frame amber-ring shadow-editorial cursor-pointer">
-                <img id="hero-selfie-photo" src="./1000329186.jpg" data-filename="1000329186.jpg"
+                <img id="hero-selfie-photo" src="./images/1000329186.jpg" data-filename="1000329186.jpg"
                   alt="Family Selfie with Sonu Chacha"
                   class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300"
                   onerror="window.__sfFallbackImg(this, 'hero-selfie')" />
                 <div id="hero-selfie-fallback" class="hidden w-full h-full bg-gradient-to-br from-amber-100 to-orange-50 p-3 flex flex-col items-center justify-center text-center">
                   <span class="w-9 h-9 rounded-full bg-ink text-white font-serif font-bold text-xs flex items-center justify-center mb-1.5">SC</span>
                   <p class="font-serif text-xs font-bold text-ink" style="margin:0;">Sonu Chacha &amp; Parivaar</p>
-                  <p class="text-[10px] text-amber-700 font-semibold" style="margin:2px 0 0;">1000329186.jpg</p>
                 </div>
               </div>
             </div>
@@ -589,7 +580,7 @@
             </div>
             <p class="text-xs font-bold uppercase tracking-wider text-ink/50" style="margin:0;color:rgba(17,24,39,0.5);">6 Family Units</p>
             <p class="font-serif text-3xl font-extrabold text-ink mt-1" style="margin:4px 0 0;">6 + Root</p>
-            <p class="text-xs text-ink/60 mt-1.5" style="margin:6px 0 0;color:rgba(17,24,39,0.6);">6 Brothers &amp; दादा जी's blessings</p>
+            <p class="text-xs text-ink/60 mt-1.5" style="margin:6px 0 0;color:rgba(17,24,39,0.6);">Each with its own leader, color &amp; badge</p>
           </div>
 
           <!-- Pillar 3 -->
@@ -624,15 +615,15 @@
       </div>
     </section>
 
-    <!-- 3. Interactive Family Units & Member Directory -->
+    <!-- 3. Grouped Family Units & Color-Coded Badges Directory -->
     <section id="units" class="py-14 sm:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 reveal">
           <div>
-            <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">Sharma Parivaar Directory</p>
-            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Our 6 Family Units &amp; 26 Members</h2>
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">6 Brothers · Color-Coded Family Groups</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Family Units &amp; Group Leaders</h2>
             <p class="text-sm sm:text-base text-ink/65 mt-2 max-w-2xl" style="color:rgba(17,24,39,0.65);">
-              Every card displays exact family lineage. Tap any member or the orange <span class="font-bold text-amber-600">+</span> corner button to open their shareable profile, award XP, or call/WhatsApp directly.
+              Every brother leads his own color-coded Unit Group with a signature Family Badge. Tap any member card or the corner <span class="font-bold text-amber-600">+</span> button to view full lineage, award XP, or WhatsApp directly.
             </p>
           </div>
 
@@ -642,24 +633,24 @@
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input id="member-search" type="search" placeholder="Search name, lineage, unit, or phone..."
+            <input id="member-search" type="search" placeholder="Search name, leader, badge, or lineage..."
               class="w-full pl-11 pr-4 py-3 rounded-full bg-white shadow-card soft-ring text-sm text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-amber-400"
               style="padding-left:44px;padding-right:16px;" />
           </div>
         </div>
 
         <!-- Filter Pills -->
-        <div id="filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-8 reveal" role="tablist" aria-label="Filter family members"></div>
+        <div id="filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-8 reveal" role="tablist" aria-label="Filter family groups"></div>
 
-        <!-- Member Cards Grid -->
-        <div id="members-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+        <!-- Grouped Family Units Container -->
+        <div id="members-groups-container" class="space-y-10"></div>
 
         <!-- Empty Search State -->
         <div id="members-empty" class="hidden text-center py-14 bg-white rounded-3xl shadow-card soft-ring">
           <p class="font-serif text-2xl font-bold text-ink">No family member matched</p>
           <p class="text-sm text-ink/60 mt-1">Try clearing your search or switching back to "All".</p>
           <button id="clear-filters-btn" type="button" class="mt-4 px-5 py-2.5 rounded-full bg-ink text-white text-xs font-bold">
-            Show All 26 Members
+            Show All 6 Groups (26 Members)
           </button>
         </div>
       </div>
@@ -697,7 +688,7 @@
                 <tr class="text-[11px] font-bold uppercase tracking-wider text-ink/50 bg-warmwhite/80">
                   <th class="py-3.5 px-5">Rank</th>
                   <th class="py-3.5 px-5">Member</th>
-                  <th class="py-3.5 px-5">Unit &amp; Lineage</th>
+                  <th class="py-3.5 px-5">Group &amp; Lineage</th>
                   <th class="py-3.5 px-5">RPG Badge</th>
                   <th class="py-3.5 px-5">Level</th>
                   <th class="py-3.5 px-5 text-right">XP</th>
@@ -877,8 +868,7 @@
 
     <!-- 7. Sweet Family Memories & Moments Gallery Section -->
     <section id="memories" class="relative py-14 sm:py-20 overflow-hidden border-t border-black/[0.04]">
-      <!-- Ambient Throwback Texture Strip -->
-      <img src="./1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
+      <img src="./images/1000242617.jpg" data-filename="1000242617.jpg" alt="" aria-hidden="true"
         class="ambient-photo opacity-[0.06] object-cover object-top"
         onerror="window.__sfFallbackImg(this, 'ambient')" />
       <div class="ambient-fade" aria-hidden="true"></div>
@@ -889,7 +879,7 @@
             <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-2">Captured Moments</p>
             <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-ink">Sweet Family Memories</h2>
             <p class="text-sm sm:text-base text-ink/65 mt-2 max-w-2xl" style="color:rgba(17,24,39,0.65);">
-              Real portraits, Raksha Bandhan celebrations, Mehndi smiles, and timeless group moments from our Sharma Parivaar album. Tap any photo to zoom in.
+              Warm moments from our Sharma Parivaar album — tap any photo to zoom in. (You can swap any file inside <code class="px-1.5 py-0.5 rounded bg-white soft-ring text-xs">images/</code> anytime!)
             </p>
           </div>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-card soft-ring text-xs font-bold text-ink shrink-0">
@@ -898,9 +888,7 @@
           </span>
         </div>
 
-        <div id="memories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
-          <!-- Populated dynamically -->
-        </div>
+        <div id="memories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal"></div>
       </div>
     </section>
   </main>
@@ -937,7 +925,7 @@
 
   <!-- FAMILY CODE LOGIN MODAL / GATE -->
   <div id="login-modal" class="hidden modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
-    <div class="bg-white rounded-3xl shadow-editorial soft-ring w-full max-w-md p-6 sm:p-8 relative overflow-hidden">
+    <div class="bg-white rounded-3xl shadow-editorial soft-ring w-full max-w-md p-6 sm:p-8 relative overflow-y-auto" style="max-height:92vh;">
       <div class="flex items-start justify-between gap-3 mb-5">
         <div>
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-[11px] font-bold uppercase tracking-wider">
@@ -967,6 +955,7 @@
 
           <div id="login-member-dropdown"
             class="hidden absolute left-0 right-0 mt-1.5 bg-white rounded-2xl shadow-editorial soft-ring max-h-56 overflow-y-auto z-50 divide-y divide-black/[0.04]"
+            style="left:0;right:0;top:100%;max-height:200px;"
             role="listbox" aria-label="Family Members">
           </div>
         </div>
@@ -1004,8 +993,8 @@
 
   <!-- LIGHTBOX VIEWER MODAL -->
   <div id="lightbox-modal" class="hidden lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
-    <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-editorial overflow-hidden">
-      <div class="flex items-center justify-between px-5 py-3.5 border-b border-black/[0.05]">
+    <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-editorial overflow-hidden" style="max-height:90vh;display:flex;flex-direction:column;">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-black/[0.05] relative z-10 bg-white" style="flex-shrink:0;">
         <div>
           <p id="lightbox-counter" class="text-[11px] font-bold uppercase tracking-wider text-amber-600" style="margin:0;">1 / 10</p>
           <h3 id="lightbox-caption" class="font-serif text-lg font-bold text-ink" style="margin:2px 0 0;">Sweet Family Together</h3>
@@ -1016,8 +1005,9 @@
         </button>
       </div>
 
-      <div class="relative bg-warmwhite flex items-center justify-center p-3 sm:p-6" style="min-height:280px;max-height:72vh;">
-        <img id="lightbox-img" src="" alt="" class="max-h-[64vh] w-auto rounded-2xl object-contain shadow-card"
+      <div class="relative bg-warmwhite flex items-center justify-center p-3 sm:p-6 overflow-hidden" style="min-height:280px;max-height:74vh;flex:1;">
+        <img id="lightbox-img" alt="" class="max-h-[64vh] w-auto rounded-2xl object-contain shadow-card"
+          style="max-height:64vh;width:auto;max-width:100%;display:block;"
           onerror="window.__sfFallbackImg(this, 'lightbox')" />
         <div id="lightbox-fallback" class="hidden py-16 px-6 text-center">
           <div class="w-16 h-16 mx-auto rounded-3xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-3">📸</div>
@@ -1027,12 +1017,12 @@
 
         <button id="lightbox-prev-btn" type="button" aria-label="Previous photo"
           class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white shadow-editorial soft-ring flex items-center justify-center text-ink font-bold hover:bg-amber-50"
-          style="transform:translateY(-50%);">
+          style="left:16px;top:50%;transform:translateY(-50%);z-index:10;">
           ‹
         </button>
         <button id="lightbox-next-btn" type="button" aria-label="Next photo"
           class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white shadow-editorial soft-ring flex items-center justify-center text-ink font-bold hover:bg-amber-50"
-          style="transform:translateY(-50%);">
+          style="right:16px;top:50%;transform:translateY(-50%);z-index:10;">
           ›
         </button>
       </div>
@@ -1064,7 +1054,111 @@
       const AUTH_STORAGE_KEY = 'sweet_family_logged_in_member_v1';
       const DOCK_COLLAPSED_KEY = 'sweet_family_dock_collapsed_v1';
 
-      // Family Album Photos (tries ./<file>, then ./images/<file>, then clean fallback)
+      // Distinct Family Group Config: Leader, Color Theme & Signature Family Badge
+      const UNIT_CONFIG = {
+        'Root': {
+          unit: 'Root',
+          groupTitle: 'Root Patriarch — दादा जी',
+          leaderId: 'dada-ji',
+          leaderName: 'दादा जी',
+          groupBadge: '👑 Royal Heritage Badge',
+          accentHex: '#D97706',
+          accentEndHex: '#F59E0B',
+          softBg: '#FEF3C7',
+          pillBg: '#FFFBEB',
+          pillText: '#B45309',
+          borderTint: 'rgba(217, 119, 6, 0.28)',
+          bannerGrad: 'linear-gradient(135deg, #FEF3C7, #FFFBEB)'
+        },
+        'Unit #1': {
+          unit: 'Unit #1',
+          groupTitle: 'Unit #1 Group — Bade Papa Family',
+          leaderId: 'bade-papa',
+          leaderName: 'Bade Papa',
+          groupBadge: '🦁 Bade Papa Pillars',
+          accentHex: '#F59E0B',
+          accentEndHex: '#F97316',
+          softBg: '#FEF3C7',
+          pillBg: '#FFFBEB',
+          pillText: '#B45309',
+          borderTint: 'rgba(245, 158, 11, 0.28)',
+          bannerGrad: 'linear-gradient(135deg, #FEF3C7, #FFF7ED)'
+        },
+        'Unit #2': {
+          unit: 'Unit #2',
+          groupTitle: 'Unit #2 Group — Manoj Sharma Family',
+          leaderId: 'manoj-sharma',
+          leaderName: 'Manoj Sharma',
+          groupBadge: '⚡ Tech & Taste Squad',
+          accentHex: '#F97316',
+          accentEndHex: '#EA580C',
+          softBg: '#FFEDD5',
+          pillBg: '#FFF7ED',
+          pillText: '#C2410C',
+          borderTint: 'rgba(249, 115, 22, 0.28)',
+          bannerGrad: 'linear-gradient(135deg, #FFEDD5, #FFF7ED)'
+        },
+        'Unit #3': {
+          unit: 'Unit #3',
+          groupTitle: 'Unit #3 Group — Chotu Chacha Family',
+          leaderId: 'chotu-chacha',
+          leaderName: 'Chotu Chacha',
+          groupBadge: '☕ Chai & Joy Makers',
+          accentHex: '#10B981',
+          accentEndHex: '#059669',
+          softBg: '#D1FAE5',
+          pillBg: '#ECFDF5',
+          pillText: '#047857',
+          borderTint: 'rgba(16, 185, 129, 0.28)',
+          bannerGrad: 'linear-gradient(135deg, #D1FAE5, #ECFDF5)'
+        },
+        'Unit #4': {
+          unit: 'Unit #4',
+          groupTitle: 'Unit #4 Group — Shiv Chacha Family',
+          leaderId: 'shiv-chacha',
+          leaderName: 'Shiv Chacha',
+          groupBadge: '🛡️ Reliable Heroes',
+          accentHex: '#E11D48',
+          accentEndHex: '#BE123C',
+          softBg: '#FFE4E6',
+          pillBg: '#FFF1F2',
+          pillText: '#BE123C',
+          borderTint: 'rgba(225, 29, 72, 0.24)',
+          bannerGrad: 'linear-gradient(135deg, #FFE4E6, #FFF1F2)'
+        },
+        'Unit #5': {
+          unit: 'Unit #5',
+          groupTitle: 'Unit #5 Group — Bablu Chacha Family',
+          leaderId: 'bablu-chacha',
+          leaderName: 'Bablu Chacha',
+          groupBadge: '🌟 Smile & Grace Crew',
+          accentHex: '#9333EA',
+          accentEndHex: '#7E22CE',
+          softBg: '#F3E8FF',
+          pillBg: '#FAF5FF',
+          pillText: '#7E22CE',
+          borderTint: 'rgba(147, 51, 234, 0.24)',
+          bannerGrad: 'linear-gradient(135deg, #F3E8FF, #FAF5FF)'
+        },
+        'Unit #6': {
+          unit: 'Unit #6',
+          groupTitle: 'Unit #6 Group — Sonu Chacha Family',
+          leaderId: 'sonu-chacha',
+          leaderName: 'Sonu Chacha',
+          groupBadge: '📣 Parivaar Connectors',
+          accentHex: '#0D9488',
+          accentEndHex: '#0F766E',
+          softBg: '#CCFBF1',
+          pillBg: '#F0FDFA',
+          pillText: '#0F766E',
+          borderTint: 'rgba(13, 148, 136, 0.26)',
+          bannerGrad: 'linear-gradient(135deg, #CCFBF1, #F0FDFA)'
+        }
+      };
+
+      const UNIT_ORDER = ['Root', 'Unit #1', 'Unit #2', 'Unit #3', 'Unit #4', 'Unit #5', 'Unit #6'];
+
+      // Family Album Photos (loads ./images/<file>, falls back to ./<file> if moved to root)
       const MEMORY_PHOTOS = [
         { file: '1000329197.jpg', caption: 'Sweet Family Together', tag: 'Group Portrait' },
         { file: '1000329186.jpg', caption: 'Fun Times & Smiles', tag: 'With Sonu Chacha' },
@@ -1085,20 +1179,20 @@
         { file: '1000348581.jpg', caption: 'Anjani Sharma' }
       ];
 
-      // Smart onerror handler: 1) try ./images/<filename>, 2) optional secondary photo, 3) graceful clean fallback
+      // Smart onerror handler: tries ./<filename> if ./images/<filename> fails, then optional secondary portrait, then clean UI fallback
       window.__sfFallbackImg = function (img, mode) {
         const filename = img.dataset.filename || '';
-        if (filename && !img.dataset.triedImagesDir) {
-          img.dataset.triedImagesDir = '1';
-          img.src = './images/' + filename;
+        if (filename && !img.dataset.triedRootDir) {
+          img.dataset.triedRootDir = '1';
+          img.src = './' + filename;
           return;
         }
         const altFile = img.dataset.altFilename || '';
         if (altFile && !img.dataset.triedAlt) {
           img.dataset.triedAlt = '1';
           img.dataset.filename = altFile;
-          delete img.dataset.triedImagesDir;
-          img.src = './' + altFile;
+          delete img.dataset.triedRootDir;
+          img.src = './images/' + altFile;
           return;
         }
         img.classList.add('hidden');
@@ -1111,22 +1205,25 @@
         } else if (mode === 'lightbox') {
           const fb = document.getElementById('lightbox-fallback');
           if (fb) fb.classList.remove('hidden');
-        } else if (mode === 'avatar') {
-          const sibling = img.nextElementSibling;
-          if (sibling) sibling.classList.remove('hidden');
-        } else if (mode === 'card-fallback') {
+        } else if (mode === 'avatar' || mode === 'card-fallback') {
           const sibling = img.nextElementSibling;
           if (sibling) sibling.classList.remove('hidden');
         }
       };
 
+      function getUnitTheme(unit) {
+        return UNIT_CONFIG[unit] || UNIT_CONFIG['Root'];
+      }
+
       function createAvatarBox(member, boxClass) {
+        const theme = getUnitTheme(member.unit);
         const wrap = document.createElement('div');
         wrap.className = `${boxClass} relative overflow-hidden bg-ink text-white font-serif font-bold flex items-center justify-center shrink-0`;
+        wrap.style.backgroundColor = theme.accentHex;
 
         if (member.avatarPhoto) {
           const img = document.createElement('img');
-          img.src = './' + member.avatarPhoto;
+          img.src = './images/' + member.avatarPhoto;
           img.dataset.filename = member.avatarPhoto;
           if (member.id === 'anjani-sharma') {
             img.dataset.altFilename = '1000348581.jpg';
@@ -1390,7 +1487,7 @@
           title: 'Welcome to Sweet Family 2027 Portal!',
           author: 'Anjani Sharma',
           date: 'Jan 01, 2027',
-          body: 'Sign in with Family Code SWEET2027 to see your floating bottom-right profile dock, lineage, and real Sweet Family photo album!'
+          body: 'Sign in with Family Code SWEET2027 to see your floating bottom-right profile dock, unit group badge, and family photo album!'
         },
         {
           id: 'n-2',
@@ -1577,7 +1674,7 @@
 
       function launchConfetti(count = 65) {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        const colors = ['#F59E0B', '#F97316', '#10B981', '#111827', '#FDE68A'];
+        const colors = ['#F59E0B', '#F97316', '#10B981', '#111827', '#E11D48', '#9333EA'];
         for (let i = 0; i < count; i++) {
           confettiParticles.push({
             x: Math.random() * confettiCanvas.width,
@@ -1684,9 +1781,10 @@
 
         lightboxImg.classList.remove('hidden');
         lightboxFallback.classList.add('hidden');
-        delete lightboxImg.dataset.triedImagesDir;
+        delete lightboxImg.dataset.triedRootDir;
+        delete lightboxImg.dataset.triedAlt;
         lightboxImg.dataset.filename = photo.file;
-        lightboxImg.src = './' + photo.file;
+        lightboxImg.src = './images/' + photo.file;
         lightboxImg.alt = photo.caption;
 
         document.getElementById('lightbox-counter').textContent = `${lightboxIndex + 1} / ${MEMORY_PHOTOS.length} · ${photo.tag}`;
@@ -1740,7 +1838,7 @@
           imgBox.className = 'gallery-photo-box w-full';
 
           const img = document.createElement('img');
-          img.src = './' + photo.file;
+          img.src = './images/' + photo.file;
           img.dataset.filename = photo.file;
           img.alt = photo.caption;
           img.loading = 'lazy';
@@ -1828,6 +1926,7 @@
           return;
         }
 
+        const theme = getUnitTheme(me.unit);
         const lvl = computeLevel(me.xp);
         const lvlName = levelTitle(lvl);
         const prog = levelProgress(me.xp);
@@ -1851,12 +1950,15 @@
           nLine.className = 'block text-xs font-bold text-ink';
           nLine.textContent = me.name;
           const xLine = document.createElement('span');
-          xLine.className = 'block text-[11px] font-semibold text-amber-600';
+          xLine.className = 'block text-[11px] font-semibold';
+          xLine.style.color = theme.pillText;
           xLine.textContent = `Lvl ${lvl} · ${me.xp} XP`;
           info.append(nLine, xLine);
 
           const chev = document.createElement('span');
-          chev.className = 'w-6 h-6 rounded-full bg-amber-50 text-amber-700 flex items-center justify-center text-xs font-bold';
+          chev.className = 'w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold';
+          chev.style.backgroundColor = theme.pillBg;
+          chev.style.color = theme.pillText;
           chev.textContent = '▲';
 
           openBtn.append(av, info, chev);
@@ -1870,7 +1972,6 @@
           return;
         }
 
-        // Expanded Floating Profile Widget Card
         const card = document.createElement('div');
         card.id = 'floating-dock-card';
         card.className = 'bg-white rounded-3xl shadow-editorial soft-ring overflow-hidden';
@@ -1879,7 +1980,8 @@
         card.style.overflowY = 'auto';
 
         const topBar = document.createElement('div');
-        topBar.className = 'bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70 px-4 py-3.5 flex items-center justify-between gap-2.5';
+        topBar.className = 'px-4 py-3.5 flex items-center justify-between gap-2.5';
+        topBar.style.background = theme.bannerGrad;
 
         const userLeft = document.createElement('div');
         userLeft.className = 'flex items-center gap-3 min-w-0';
@@ -1895,9 +1997,10 @@
         nameEl.textContent = me.name;
 
         const badgeEl = document.createElement('p');
-        badgeEl.className = 'text-[11px] font-bold text-amber-700 truncate';
+        badgeEl.className = 'text-[11px] font-bold truncate';
         badgeEl.style.margin = '2px 0 0';
-        badgeEl.textContent = me.badge;
+        badgeEl.style.color = theme.pillText;
+        badgeEl.textContent = `${me.badge} · ${theme.groupBadge}`;
 
         nameCol.append(nameEl, badgeEl);
         userLeft.append(avatar, nameCol);
@@ -1923,7 +2026,7 @@
         lineageBox.className = 'px-3 py-2 rounded-xl bg-warmwhite soft-ring text-xs';
         const linLabel = document.createElement('span');
         linLabel.className = 'block text-[10px] font-bold uppercase tracking-wider text-ink/50';
-        linLabel.textContent = `Lineage · ${me.unit}`;
+        linLabel.textContent = `${me.unit} · Leader: ${theme.leaderName}`;
         const linVal = document.createElement('span');
         linVal.className = 'block font-semibold text-ink mt-0.5';
         linVal.textContent = me.lineage;
@@ -1943,9 +2046,10 @@
         const barTrack = document.createElement('div');
         barTrack.className = 'h-2 w-full rounded-full bg-warmwhite overflow-hidden';
         const barFill = document.createElement('div');
-        barFill.className = 'h-full rounded-full bg-gradient-to-r from-amber-400 to-orange-500';
+        barFill.className = 'h-full rounded-full';
         barFill.style.height = '100%';
         barFill.style.width = `${prog.pct}%`;
+        barFill.style.background = `linear-gradient(90deg, ${theme.accentHex}, ${theme.accentEndHex})`;
         barTrack.appendChild(barFill);
         xpBox.append(xpTop, barTrack);
 
@@ -2035,6 +2139,7 @@
         }
 
         matches.forEach((m) => {
+          const theme = getUnitTheme(m.unit);
           const item = document.createElement('button');
           item.type = 'button';
           item.setAttribute('role', 'option');
@@ -2053,8 +2158,10 @@
           left.append(n, lin);
 
           const tag = document.createElement('span');
-          tag.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-warmwhite soft-ring text-ink/70 shrink-0';
-          tag.textContent = m.roles.includes('Admin') ? 'Admin' : `Lvl ${computeLevel(m.xp)}`;
+          tag.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full shrink-0';
+          tag.style.backgroundColor = theme.pillBg;
+          tag.style.color = theme.pillText;
+          tag.textContent = m.unit;
 
           item.append(left, tag);
           item.addEventListener('click', () => selectLoginMember(m));
@@ -2084,8 +2191,8 @@
         }
         loginCodeInput.value = '';
         renderLoginDropdown('');
+        loginDropdown.classList.add('hidden');
         loginModal.classList.remove('hidden');
-        setTimeout(() => loginMemberInput.focus(), 60);
       }
 
       function closeLoginModal() {
@@ -2165,7 +2272,7 @@
         document.getElementById('pillar-top-xp').textContent = `${top.xp} XP · ${top.badge}`;
       }
 
-      const FILTERS = ['All', 'Root', 'Unit #1', 'Unit #2', 'Unit #3', 'Unit #4', 'Unit #5', 'Unit #6', 'Admins', 'Seniors', 'Juniors'];
+      const FILTERS = ['All', 'Root', 'Unit #1', 'Unit #2', 'Unit #3', 'Unit #4', 'Unit #5', 'Unit #6', 'Leaders', 'Admins', 'Seniors', 'Juniors'];
 
       function renderFilterPills() {
         const container = document.getElementById('filter-pills');
@@ -2176,20 +2283,44 @@
           btn.setAttribute('role', 'tab');
           btn.setAttribute('aria-selected', String(activeFilter === f));
           const isActive = activeFilter === f;
-          btn.className = isActive
-            ? 'shrink-0 px-4 py-2 rounded-full bg-ink text-white text-xs font-bold shadow-sm transition-all'
-            : 'shrink-0 px-4 py-2 rounded-full bg-white soft-ring text-ink/75 text-xs font-bold hover:bg-amber-50 hover:text-amber-700 transition-all';
-          btn.textContent = f;
+          const unitTheme = UNIT_CONFIG[f];
+
+          if (isActive) {
+            btn.className = 'shrink-0 px-4 py-2 rounded-full text-white text-xs font-bold shadow-sm transition-all inline-flex items-center gap-1.5';
+            btn.style.backgroundColor = unitTheme ? unitTheme.accentHex : '#111827';
+          } else {
+            btn.className = 'shrink-0 px-4 py-2 rounded-full bg-white soft-ring text-ink/80 text-xs font-bold hover:bg-amber-50 transition-all inline-flex items-center gap-1.5';
+          }
+
+          if (unitTheme) {
+            const dot = document.createElement('span');
+            dot.className = 'rounded-full shrink-0';
+            dot.style.width = '8px';
+            dot.style.height = '8px';
+            dot.style.backgroundColor = isActive ? '#FFFFFF' : unitTheme.accentHex;
+            btn.appendChild(dot);
+          }
+
+          const lbl = document.createElement('span');
+          lbl.textContent = unitTheme ? `${f} · ${unitTheme.leaderName}` : f;
+          btn.appendChild(lbl);
+
           btn.addEventListener('click', () => {
             activeFilter = f;
             renderFilterPills();
-            renderMembersGrid();
+            renderGroupedDirectory();
           });
           container.appendChild(btn);
         });
       }
 
+      function isUnitLeader(member) {
+        const cfg = UNIT_CONFIG[member.unit];
+        return Boolean(cfg && cfg.leaderId === member.id);
+      }
+
       function matchesFilter(member) {
+        if (activeFilter === 'Leaders') return isUnitLeader(member);
         if (activeFilter === 'Admins') return member.roles.includes('Admin');
         if (activeFilter === 'Seniors') return member.roles.includes('Senior');
         if (activeFilter === 'Juniors') return member.roles.includes('Junior');
@@ -2200,20 +2331,157 @@
       function matchesSearch(member) {
         if (!searchQuery.trim()) return true;
         const q = searchQuery.trim().toLowerCase();
+        const theme = getUnitTheme(member.unit);
         return (
           member.name.toLowerCase().includes(q) ||
           member.badge.toLowerCase().includes(q) ||
           member.lineage.toLowerCase().includes(q) ||
           member.unitLabel.toLowerCase().includes(q) ||
+          theme.groupTitle.toLowerCase().includes(q) ||
+          theme.groupBadge.toLowerCase().includes(q) ||
+          theme.leaderName.toLowerCase().includes(q) ||
           member.phone.toLowerCase().includes(q) ||
           member.roles.join(' ').toLowerCase().includes(q)
         );
       }
 
-      function renderMembersGrid() {
-        const grid = document.getElementById('members-grid');
+      function createMemberCard(m, theme) {
+        const lvl = computeLevel(m.xp);
+        const prog = levelProgress(m.xp);
+        const leader = isUnitLeader(m);
+
+        const card = document.createElement('article');
+        card.className = 'group relative bg-white rounded-3xl shadow-card hover:-translate-y-1 transition-all overflow-hidden flex flex-col cursor-pointer';
+        card.style.boxShadow = leader
+          ? `0 0 0 2px ${theme.accentHex}, 0 18px 36px -12px ${theme.borderTint}`
+          : `0 0 0 1px ${theme.borderTint}, 0 10px 28px -10px rgba(17, 24, 39, 0.06)`;
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `Open profile for ${m.name}`);
+
+        const openMember = () => {
+          window.location.hash = `member=${m.id}`;
+        };
+        card.addEventListener('click', openMember);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openMember();
+          }
+        });
+
+        const banner = document.createElement('div');
+        banner.className = 'h-20 px-5 pt-4 flex items-start justify-between relative';
+        banner.style.background = theme.bannerGrad;
+
+        const unitPill = document.createElement('span');
+        unitPill.className = 'px-2.5 py-1 rounded-full bg-white text-[11px] font-bold shadow-sm';
+        unitPill.style.color = theme.pillText;
+        unitPill.textContent = leader ? `👑 Unit Leader` : m.unit;
+
+        const colorDot = document.createElement('span');
+        colorDot.className = 'rounded-full mt-1';
+        colorDot.style.width = '10px';
+        colorDot.style.height = '10px';
+        colorDot.style.backgroundColor = theme.accentHex;
+        banner.append(unitPill, colorDot);
+
+        const body = document.createElement('div');
+        body.className = 'px-5 pb-6 pt-0 flex-1 flex flex-col relative';
+
+        const avatarRow = document.createElement('div');
+        avatarRow.className = '-mt-7 mb-3 flex items-end justify-between';
+        avatarRow.style.marginTop = '-28px';
+
+        const avatar = createAvatarBox(m, 'w-14 h-14 rounded-2xl text-lg shadow-md ring-4 ring-white');
+
+        const lvlTag = document.createElement('span');
+        lvlTag.className = 'px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold';
+        lvlTag.textContent = `Lvl ${lvl}`;
+
+        avatarRow.append(avatar, lvlTag);
+
+        const nameEl = document.createElement('h4');
+        nameEl.className = 'font-serif text-xl font-bold text-ink leading-snug transition-colors';
+        nameEl.style.margin = '0';
+        nameEl.textContent = m.name;
+
+        const lineageEl = document.createElement('p');
+        lineageEl.className = 'text-xs font-semibold text-ink/60 mt-1';
+        lineageEl.style.margin = '4px 0 0';
+        lineageEl.textContent = m.lineage;
+
+        const badgeRow = document.createElement('div');
+        badgeRow.className = 'mt-2 flex flex-wrap items-center gap-1.5';
+        badgeRow.style.marginTop = '8px';
+
+        const rpgBadge = document.createElement('span');
+        rpgBadge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold';
+        rpgBadge.style.backgroundColor = theme.pillBg;
+        rpgBadge.style.color = theme.pillText;
+        rpgBadge.textContent = m.badge;
+        badgeRow.appendChild(rpgBadge);
+
+        m.roles.forEach((role) => {
+          const rSpan = document.createElement('span');
+          rSpan.className = 'px-2 py-0.5 rounded-full bg-warmwhite soft-ring text-ink/70 text-[10px] font-bold';
+          rSpan.textContent = role;
+          badgeRow.appendChild(rSpan);
+        });
+
+        const xpWrap = document.createElement('div');
+        xpWrap.className = 'mt-auto pt-4 pr-10';
+        xpWrap.style.marginTop = 'auto';
+        xpWrap.style.paddingTop = '16px';
+        xpWrap.style.paddingRight = '44px';
+
+        const xpHeader = document.createElement('div');
+        xpHeader.className = 'flex items-center justify-between text-xs font-bold mb-1.5';
+        xpHeader.style.marginBottom = '6px';
+        const xpVal = document.createElement('span');
+        xpVal.className = 'text-ink';
+        xpVal.textContent = `${m.xp} XP`;
+        const xpPct = document.createElement('span');
+        xpPct.className = 'text-ink/50';
+        xpPct.textContent = `${prog.pct}%`;
+        xpHeader.append(xpVal, xpPct);
+
+        const barBg = document.createElement('div');
+        barBg.className = 'h-2 w-full rounded-full bg-warmwhite overflow-hidden';
+        const barFill = document.createElement('div');
+        barFill.className = 'h-full rounded-full transition-all duration-500';
+        barFill.style.height = '100%';
+        barFill.style.width = `${prog.pct}%`;
+        barFill.style.background = `linear-gradient(90deg, ${theme.accentHex}, ${theme.accentEndHex})`;
+        barBg.appendChild(barFill);
+
+        xpWrap.append(xpHeader, barBg);
+
+        // Distinct Color Bottom-Right '+' Corner Action Button
+        const plusBtn = document.createElement('button');
+        plusBtn.type = 'button';
+        plusBtn.title = `View ${m.name} profile`;
+        plusBtn.setAttribute('aria-label', `View ${m.name} profile`);
+        plusBtn.className = 'absolute bottom-0 right-0 w-11 h-11 rounded-tl-2xl text-white font-bold text-lg flex items-center justify-center shadow-sm group-hover:brightness-105 transition-all';
+        plusBtn.style.bottom = '0';
+        plusBtn.style.right = '0';
+        plusBtn.style.background = `linear-gradient(135deg, ${theme.accentHex}, ${theme.accentEndHex})`;
+        plusBtn.textContent = '+';
+        plusBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          openMember();
+        });
+
+        body.append(avatarRow, nameEl, lineageEl, badgeRow, xpWrap, plusBtn);
+        card.append(banner, body);
+        return card;
+      }
+
+      // Render Members Grouped by Unit (Root + Unit #1 to #6 with Distinct Colors, Leader & Group Badge)
+      function renderGroupedDirectory() {
+        const container = document.getElementById('members-groups-container');
         const empty = document.getElementById('members-empty');
-        grid.textContent = '';
+        container.textContent = '';
 
         const filtered = state.members.filter((m) => matchesFilter(m) && matchesSearch(m));
         if (filtered.length === 0) {
@@ -2222,125 +2490,68 @@
         }
         empty.classList.add('hidden');
 
-        filtered.forEach((m) => {
-          const lvl = computeLevel(m.xp);
-          const prog = levelProgress(m.xp);
+        UNIT_ORDER.forEach((unitKey) => {
+          const unitMembers = filtered.filter((m) => m.unit === unitKey);
+          if (unitMembers.length === 0) return;
 
-          const card = document.createElement('article');
-          card.className = 'group relative bg-white rounded-3xl shadow-card soft-ring hover:shadow-cardHover hover:-translate-y-1 transition-all overflow-hidden flex flex-col cursor-pointer';
-          card.setAttribute('tabindex', '0');
-          card.setAttribute('role', 'button');
-          card.setAttribute('aria-label', `Open profile for ${m.name}`);
+          const theme = getUnitTheme(unitKey);
+          const allUnitMembers = state.members.filter((m) => m.unit === unitKey);
+          const totalGroupXp = allUnitMembers.reduce((s, m) => s + m.xp, 0);
 
-          const openMember = () => {
-            window.location.hash = `member=${m.id}`;
-          };
-          card.addEventListener('click', openMember);
-          card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              openMember();
-            }
+          const groupBlock = document.createElement('section');
+          groupBlock.className = 'bg-white rounded-3xl p-5 sm:p-7 shadow-card overflow-hidden';
+          groupBlock.style.boxShadow = `0 0 0 1px ${theme.borderTint}, 0 12px 32px -12px rgba(17, 24, 39, 0.06)`;
+          groupBlock.style.borderTop = `5px solid ${theme.accentHex}`;
+
+          // Group Header with Distinct Color, Leader Callout & Group Badge
+          const header = document.createElement('div');
+          header.className = 'flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 border-b border-black/[0.05]';
+
+          const hLeft = document.createElement('div');
+          const topBadges = document.createElement('div');
+          topBadges.className = 'flex flex-wrap items-center gap-2 mb-2';
+
+          // Distinct Family Group Badge ("Unka Ek Badge")
+          const groupBadge = document.createElement('span');
+          groupBadge.className = 'px-3 py-1 rounded-full text-xs font-extrabold';
+          groupBadge.style.backgroundColor = theme.softBg;
+          groupBadge.style.color = theme.pillText;
+          groupBadge.textContent = theme.groupBadge;
+
+          const statsPill = document.createElement('span');
+          statsPill.className = 'px-3 py-1 rounded-full bg-warmwhite soft-ring text-[11px] font-bold text-ink/70';
+          statsPill.textContent = `${unitMembers.length} Member${unitMembers.length > 1 ? 's' : ''} · ${totalGroupXp.toLocaleString('en-IN')} Group XP`;
+
+          topBadges.append(groupBadge, statsPill);
+
+          const groupTitle = document.createElement('h3');
+          groupTitle.className = 'font-serif text-2xl font-extrabold text-ink';
+          groupTitle.style.margin = '0';
+          groupTitle.textContent = theme.groupTitle;
+
+          hLeft.append(topBadges, groupTitle);
+
+          // Unit Leader Button Pill
+          const leaderBtn = document.createElement('button');
+          leaderBtn.type = 'button';
+          leaderBtn.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-white text-xs font-bold shadow-sm hover:brightness-105 active:scale-95 transition-all shrink-0 self-start sm:self-center';
+          leaderBtn.style.background = `linear-gradient(135deg, ${theme.accentHex}, ${theme.accentEndHex})`;
+          leaderBtn.textContent = `👑 Leader: ${theme.leaderName}`;
+          leaderBtn.addEventListener('click', () => {
+            window.location.hash = `member=${theme.leaderId}`;
           });
 
-          const banner = document.createElement('div');
-          banner.className = 'h-20 bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100/70 px-5 pt-4 flex items-start justify-between relative';
+          header.append(hLeft, leaderBtn);
 
-          const unitPill = document.createElement('span');
-          unitPill.className = 'px-2.5 py-1 rounded-full bg-white text-[11px] font-bold text-ink/80 shadow-sm';
-          unitPill.textContent = m.unit;
-
-          const roleDot = document.createElement('span');
-          roleDot.className = 'w-2.5 h-2.5 rounded-full bg-amber-400/80 mt-1';
-          roleDot.style.width = '10px';
-          roleDot.style.height = '10px';
-          roleDot.style.background = '#FBBF24';
-          banner.append(unitPill, roleDot);
-
-          const body = document.createElement('div');
-          body.className = 'px-5 pb-6 pt-0 flex-1 flex flex-col relative';
-
-          const avatarRow = document.createElement('div');
-          avatarRow.className = '-mt-7 mb-3 flex items-end justify-between';
-          avatarRow.style.marginTop = '-28px';
-
-          const avatar = createAvatarBox(m, 'w-14 h-14 rounded-2xl text-lg shadow-md ring-4 ring-white');
-
-          const lvlTag = document.createElement('span');
-          lvlTag.className = 'px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold';
-          lvlTag.textContent = `Lvl ${lvl}`;
-
-          avatarRow.append(avatar, lvlTag);
-
-          const nameEl = document.createElement('h3');
-          nameEl.className = 'font-serif text-xl font-bold text-ink leading-snug group-hover:text-amber-600 transition-colors';
-          nameEl.style.margin = '0';
-          nameEl.textContent = m.name;
-
-          const lineageEl = document.createElement('p');
-          lineageEl.className = 'text-xs font-semibold text-ink/60 mt-1';
-          lineageEl.style.margin = '4px 0 0';
-          lineageEl.textContent = m.lineage;
-
-          const badgeRow = document.createElement('div');
-          badgeRow.className = 'mt-2 flex flex-wrap items-center gap-1.5';
-          badgeRow.style.marginTop = '8px';
-
-          const rpgBadge = document.createElement('span');
-          rpgBadge.className = 'px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 text-[11px] font-bold';
-          rpgBadge.textContent = m.badge;
-          badgeRow.appendChild(rpgBadge);
-
-          m.roles.forEach((role) => {
-            const rSpan = document.createElement('span');
-            rSpan.className = 'px-2 py-0.5 rounded-full bg-warmwhite soft-ring text-ink/70 text-[10px] font-bold';
-            rSpan.textContent = role;
-            badgeRow.appendChild(rSpan);
+          // Unit Members Grid
+          const grid = document.createElement('div');
+          grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5';
+          unitMembers.forEach((m) => {
+            grid.appendChild(createMemberCard(m, theme));
           });
 
-          const xpWrap = document.createElement('div');
-          xpWrap.className = 'mt-auto pt-4 pr-10';
-          xpWrap.style.marginTop = 'auto';
-          xpWrap.style.paddingTop = '16px';
-          xpWrap.style.paddingRight = '44px';
-
-          const xpHeader = document.createElement('div');
-          xpHeader.className = 'flex items-center justify-between text-xs font-bold mb-1.5';
-          xpHeader.style.marginBottom = '6px';
-          const xpVal = document.createElement('span');
-          xpVal.className = 'text-ink';
-          xpVal.textContent = `${m.xp} XP`;
-          const xpPct = document.createElement('span');
-          xpPct.className = 'text-ink/50';
-          xpPct.textContent = `${prog.pct}%`;
-          xpHeader.append(xpVal, xpPct);
-
-          const barBg = document.createElement('div');
-          barBg.className = 'h-2 w-full rounded-full bg-warmwhite overflow-hidden';
-          const barFill = document.createElement('div');
-          barFill.className = 'h-full rounded-full bg-gradient-to-r from-amber-400 to-orange-500 transition-all duration-500';
-          barFill.style.height = '100%';
-          barFill.style.width = `${prog.pct}%`;
-          barBg.appendChild(barFill);
-
-          xpWrap.append(xpHeader, barBg);
-
-          const plusBtn = document.createElement('button');
-          plusBtn.type = 'button';
-          plusBtn.title = `View ${m.name} profile`;
-          plusBtn.setAttribute('aria-label', `View ${m.name} profile`);
-          plusBtn.className = 'absolute bottom-0 right-0 w-11 h-11 rounded-tl-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white font-bold text-lg flex items-center justify-center shadow-sm group-hover:brightness-105 transition-all';
-          plusBtn.style.bottom = '0';
-          plusBtn.style.right = '0';
-          plusBtn.textContent = '+';
-          plusBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            openMember();
-          });
-
-          body.append(avatarRow, nameEl, lineageEl, badgeRow, xpWrap, plusBtn);
-          card.append(banner, body);
-          grid.appendChild(card);
+          groupBlock.append(header, grid);
+          container.appendChild(groupBlock);
         });
       }
 
@@ -2359,6 +2570,7 @@
 
         podiumOrder.forEach(({ member, rank, orderClass, heightClass, ringClass }) => {
           if (!member) return;
+          const theme = getUnitTheme(member.unit);
           const card = document.createElement('div');
           card.className = `${orderClass} ${heightClass} bg-white rounded-3xl p-6 shadow-editorial soft-ring text-center cursor-pointer hover:-translate-y-1 transition-all`;
           card.addEventListener('click', () => { window.location.hash = `member=${member.id}`; });
@@ -2375,8 +2587,9 @@
           name.textContent = member.name;
 
           const badge = document.createElement('p');
-          badge.className = 'text-xs font-bold text-amber-600 mt-1';
-          badge.textContent = `${member.badge} · ${member.unit}`;
+          badge.className = 'text-xs font-bold mt-1';
+          badge.style.color = theme.pillText;
+          badge.textContent = `${member.badge} · ${theme.groupBadge}`;
 
           const xp = document.createElement('p');
           xp.className = 'font-serif text-2xl font-extrabold text-ink mt-3';
@@ -2400,6 +2613,7 @@
         tbody.textContent = '';
 
         tableList.forEach((m) => {
+          const theme = getUnitTheme(m.unit);
           const tr = document.createElement('tr');
           tr.className = 'hover:bg-amber-50/40 cursor-pointer transition-colors';
           tr.addEventListener('click', () => { window.location.hash = `member=${m.id}`; });
@@ -2413,13 +2627,23 @@
           tdName.textContent = m.name;
 
           const tdUnit = document.createElement('td');
-          tdUnit.className = 'py-3.5 px-5 text-xs font-semibold text-ink/70';
-          tdUnit.textContent = `${m.unit} · ${m.lineage}`;
+          tdUnit.className = 'py-3.5 px-5 text-xs font-semibold text-ink/75';
+          const unitBadgeSpan = document.createElement('span');
+          unitBadgeSpan.className = 'inline-block px-2 py-0.5 rounded-full text-[10px] font-bold mr-2';
+          unitBadgeSpan.style.backgroundColor = theme.pillBg;
+          unitBadgeSpan.style.color = theme.pillText;
+          unitBadgeSpan.style.marginRight = '6px';
+          unitBadgeSpan.textContent = m.unit;
+          const linSpan = document.createElement('span');
+          linSpan.textContent = m.lineage;
+          tdUnit.append(unitBadgeSpan, linSpan);
 
           const tdBadge = document.createElement('td');
           tdBadge.className = 'py-3.5 px-5';
           const bPill = document.createElement('span');
-          bPill.className = 'px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold';
+          bPill.className = 'px-2.5 py-1 rounded-full text-xs font-bold';
+          bPill.style.backgroundColor = theme.pillBg;
+          bPill.style.color = theme.pillText;
           bPill.textContent = m.badge;
           tdBadge.appendChild(bPill);
 
@@ -2602,6 +2826,8 @@
         profileView.classList.remove('hidden');
         window.scrollTo({ top: 0, behavior: 'instant' });
 
+        const theme = getUnitTheme(member.unit);
+        const leader = isUnitLeader(member);
         const me = getLoggedInMember();
         const isMe = me && me.id === member.id;
         const lvl = computeLevel(member.xp);
@@ -2614,14 +2840,16 @@
         container.textContent = '';
 
         const banner = document.createElement('div');
-        banner.className = 'bg-gradient-to-br from-amber-100 via-orange-50 to-amber-50 p-6 sm:p-10 relative';
+        banner.className = 'p-6 sm:p-10 relative';
+        banner.style.background = theme.bannerGrad;
 
         const topMeta = document.createElement('div');
         topMeta.className = 'flex flex-wrap items-center justify-between gap-3';
 
         const unitTag = document.createElement('span');
-        unitTag.className = 'px-3.5 py-1.5 rounded-full bg-white text-xs font-bold text-ink shadow-sm';
-        unitTag.textContent = member.unitLabel + (isMe ? ' · Logged-in Profile' : '');
+        unitTag.className = 'px-3.5 py-1.5 rounded-full bg-white text-xs font-bold shadow-sm';
+        unitTag.style.color = theme.pillText;
+        unitTag.textContent = `${theme.groupBadge} · ${member.unitLabel}` + (isMe ? ' · Logged-in Profile' : '');
 
         const lvlPill = document.createElement('span');
         lvlPill.className = 'px-3.5 py-1.5 rounded-full bg-emerald-500 text-white text-xs font-extrabold shadow-sm';
@@ -2644,13 +2872,22 @@
         const lineageP = document.createElement('p');
         lineageP.className = 'text-sm font-bold text-ink/75 mt-1';
         lineageP.style.margin = '4px 0 0';
-        lineageP.textContent = member.lineage;
+        lineageP.textContent = `${member.lineage} · Leader: ${theme.leaderName}`;
 
         const badgeLine = document.createElement('div');
         badgeLine.className = 'mt-2 flex flex-wrap items-center gap-2';
         badgeLine.style.marginTop = '8px';
+
+        if (leader) {
+          const lPill = document.createElement('span');
+          lPill.className = 'px-3 py-1 rounded-full bg-ink text-white text-xs font-bold';
+          lPill.textContent = '👑 Unit Group Leader';
+          badgeLine.appendChild(lPill);
+        }
+
         const mainBadge = document.createElement('span');
-        mainBadge.className = 'px-3 py-1 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold';
+        mainBadge.className = 'px-3 py-1 rounded-full text-white text-xs font-bold';
+        mainBadge.style.background = `linear-gradient(135deg, ${theme.accentHex}, ${theme.accentEndHex})`;
         mainBadge.textContent = member.badge;
         badgeLine.appendChild(mainBadge);
 
@@ -2699,7 +2936,7 @@
             });
 
             const pImg = document.createElement('img');
-            pImg.src = './' + item.file;
+            pImg.src = './images/' + item.file;
             pImg.dataset.filename = item.file;
             pImg.alt = item.caption;
             pImg.className = 'w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300';
@@ -2710,10 +2947,7 @@
             const pText = document.createElement('span');
             pText.className = 'font-serif text-xs font-bold text-ink';
             pText.textContent = item.caption;
-            const pFile = document.createElement('span');
-            pFile.className = 'text-[10px] text-amber-700 mt-0.5';
-            pFile.textContent = item.file;
-            pFallback.append(pText, pFile);
+            pFallback.append(pText);
 
             tile.append(pImg, pFallback);
             mGrid.appendChild(tile);
@@ -2732,7 +2966,8 @@
         xpTitle.style.margin = '0';
         xpTitle.textContent = 'Level Progress & Admin XP Updater';
         const xpNext = document.createElement('span');
-        xpNext.className = 'text-xs font-bold text-amber-700';
+        xpNext.className = 'text-xs font-bold';
+        xpNext.style.color = theme.pillText;
         xpNext.textContent = `${prog.pct}% · ${prog.nextLabel}`;
         xpTop.append(xpTitle, xpNext);
 
@@ -2740,9 +2975,10 @@
         barOuter.className = 'h-3 w-full rounded-full bg-white overflow-hidden soft-ring';
         barOuter.style.margin = '12px 0';
         const barInner = document.createElement('div');
-        barInner.className = 'h-full rounded-full bg-gradient-to-r from-amber-400 to-orange-500 transition-all duration-500';
+        barInner.className = 'h-full rounded-full transition-all duration-500';
         barInner.style.height = '100%';
         barInner.style.width = `${prog.pct}%`;
+        barInner.style.background = `linear-gradient(90deg, ${theme.accentHex}, ${theme.accentEndHex})`;
         barOuter.appendChild(barInner);
 
         const xpBtns = document.createElement('div');
@@ -2820,7 +3056,8 @@
 
         const saveBtn = document.createElement('button');
         saveBtn.type = 'submit';
-        saveBtn.className = 'px-6 py-3 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs sm:text-sm font-bold shadow-sm hover:brightness-105 active:scale-95 transition-all';
+        saveBtn.className = 'px-6 py-3 rounded-full text-white text-xs sm:text-sm font-bold shadow-sm hover:brightness-105 active:scale-95 transition-all';
+        saveBtn.style.background = `linear-gradient(135deg, ${theme.accentHex}, ${theme.accentEndHex})`;
         saveBtn.textContent = 'Save Bio & 2027 Goal';
 
         editForm.addEventListener('submit', (e) => {
@@ -3181,7 +3418,7 @@
 
       document.getElementById('member-search').addEventListener('input', (e) => {
         searchQuery = e.target.value;
-        renderMembersGrid();
+        renderGroupedDirectory();
       });
 
       document.getElementById('clear-filters-btn').addEventListener('click', () => {
@@ -3189,7 +3426,7 @@
         searchQuery = '';
         document.getElementById('member-search').value = '';
         renderFilterPills();
-        renderMembersGrid();
+        renderGroupedDirectory();
       });
 
       document.querySelectorAll('.sort-btn').forEach((btn) => {
@@ -3259,7 +3496,7 @@
         renderNavbarAuth();
         renderStats();
         renderFilterPills();
-        renderMembersGrid();
+        renderGroupedDirectory();
         renderLeaderboard();
         renderFestivals();
         renderNotices();
